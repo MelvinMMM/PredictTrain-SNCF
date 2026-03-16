@@ -1,0 +1,3120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PublicationDelivery version="1.09:FR-NETEX_HORAIRE-2.1-1.0" xmlns="http://www.netex.org.uk/netex" xmlns:core="http://www.govtalk.gov.uk/core" xmlns:gml="http://www.opengis.net/gml/3.2" xmlns:ifopt="http://www.ifopt.org.uk/ifopt" xmlns:siri="http://www.siri.org.uk/siri" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.netex.org.uk/netex">
+	<PublicationTimestamp>2026-02-27T15:26:23+00:00</PublicationTimestamp>
+	<ParticipantRef>TN</ParticipantRef>
+	<dataObjects>
+		<GeneralFrame id="FR:GeneralFrame:NETEX_HORAIRE:" version="any">
+			<members>
+				<Route id="FR:Route:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378:" version="any">
+					<Name>Dreux - Gare Montparnasse</Name>
+					<Distance>0</Distance>
+					<LineRef ref="FR:Line:IDFM_C02370:">
+					</LineRef>
+					<DirectionType>outbound</DirectionType>
+					<pointsInSequence>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_1:" order="1" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_1:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_2:" order="2" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_2:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_3:" order="3" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_3:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_4:" order="4" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_4:">
+							</RoutePointRef>
+						</PointOnRoute>
+					</pointsInSequence>
+				</Route>
+				<Route id="FR:Route:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492:" version="any">
+					<Name>Gare Montparnasse - Dreux</Name>
+					<Distance>0</Distance>
+					<LineRef ref="FR:Line:IDFM_C02370:">
+					</LineRef>
+					<DirectionType>inbound</DirectionType>
+					<pointsInSequence>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_1:" order="1" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_1:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_2:" order="2" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_2:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_3:" order="3" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_3:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_4:" order="4" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_4:">
+							</RoutePointRef>
+						</PointOnRoute>
+					</pointsInSequence>
+				</Route>
+				<Route id="FR:Route:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635:" version="any">
+					<Name>Dreux - Gare Montparnasse</Name>
+					<Distance>0</Distance>
+					<LineRef ref="FR:Line:IDFM_C02370:">
+					</LineRef>
+					<DirectionType>inbound</DirectionType>
+					<pointsInSequence>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_1:" order="1" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_1:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_2:" order="2" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_2:">
+							</RoutePointRef>
+						</PointOnRoute>
+						<PointOnRoute id="FR:PointOnRoute:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_3:" order="3" version="any">
+							<RoutePointRef ref="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_3:">
+							</RoutePointRef>
+						</PointOnRoute>
+					</pointsInSequence>
+				</Route>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_2:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636421 6855344</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_3:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378_4:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_2:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636478 6855344.000000001</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_3:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492_4:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_2:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636421 6855344</gml:pos>
+					</Location>
+				</RoutePoint>
+				<RoutePoint id="FR:RoutePoint:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635_3:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</RoutePoint>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_14:" order="15" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_14:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_14:" order="15" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_14:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_8e00457b-4ca0-4158-bc18-736c7341a378:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_14:" order="15" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_14:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_9:" order="10" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_9:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_9:" order="10" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_9:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_66dfe6e6-f63a-478f-8020-3e0e76241492:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_9:" order="10" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_9:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ServiceJourneyPattern id="FR:ServiceJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25:" version="any">
+					<Distance>0</Distance>
+					<RouteRef ref="FR:Route:IDFM_SNCF_604ff741-c6dd-4ff4-97e3-17c05c9eb635:">
+					</RouteRef>
+					<pointsInSequence>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_1:" order="2" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_1:">
+							</ScheduledStopPointRef>
+							<ForAlighting>false</ForAlighting>
+							<ForBoarding>true</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_14:" order="15" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_14:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+						<StopPointInJourneyPattern id="FR:StopPointInJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_22:" order="23" version="any">
+							<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_22:">
+							</ScheduledStopPointRef>
+							<ForAlighting>true</ForAlighting>
+							<ForBoarding>false</ForBoarding>
+						</StopPointInJourneyPattern>
+					</pointsInSequence>
+				</ServiceJourneyPattern>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_14:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_14:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_14:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636421 6855344</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_9:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636478 6855344.000000001</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_9:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_9:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636451.5 6855367.931800001</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_1:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">580153 6849123.499999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_14:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">636421 6855344</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<ScheduledStopPoint id="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_22:" version="any">
+					<Location>
+						<gml:pos srsName="EPSG:2154">649824 6860034.999999999</gml:pos>
+					</Location>
+				</ScheduledStopPoint>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_14:" order="15" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_14:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43219:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_14:" order="15" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_14:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43219:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_14:" order="15" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_14:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_472104:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_9:" order="10" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_9:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_472407:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_9:" order="10" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_9:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43219:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_9:" order="10" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_9:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43219:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_1:" order="2" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_1:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_411493_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_411492:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_14:" order="15" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_14:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_63880_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_472104:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<PassengerStopAssignment id="FR:PassengerStopAssignment:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_22:" order="23" version="any">
+					<ScheduledStopPointRef ref="FR:ScheduledStopPoint:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25_22:">
+					</ScheduledStopPointRef>
+					<StopPlaceRef ref="FR:StopPlace:IDFM_71139_rail:">
+					</StopPlaceRef>
+					<QuayRef ref="FR:Quay:IDFM_monomodalStopPlace_43238:">
+					</QuayRef>
+				</PassengerStopAssignment>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058506:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:20:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_1990c779-dcd4-4fe9-9e36-0a5b8c56ee87:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054085:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:15:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_24f3c1e0-8040-4a5a-83ef-36c23356e5e5:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50070847:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:20:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:21:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:56:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:57:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:09:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:09:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_3414a36c-76b6-4b78-bd24-53b98b9ff05e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50057931:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:05:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:21:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_4a8b8e2c-465a-4ab6-aacf-6de281a593a5:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50050554:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>23:04:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>23:05:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>23:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>23:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_75ef2a4e-6ea0-419c-a0da-440301901f49:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058966:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b7e3c0bb-8440-4a64-ab73-2f5f6ca79f1f:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50050554:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_150ad5fd-6a3e-442b-8c3b-b13ad24edd15:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:42:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:43:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:24:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:25:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:37:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:37:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049626:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:14:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_348a84bc-d753-4447-8f01-5f560543b4c2:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50050554:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:48:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:49:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:35:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:35:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_353a460e-f5e5-4e08-9b92-343b547f6786:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_45e3e08b-5477-4e9c-ba9c-a5c4a83fb597:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:20:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_47646baf-ab1a-4c37-b2b3-2f4efc3ee861:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50070813:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:18:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_5091d791-6f3c-4ace-9d4d-b68efef46952:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_5822d963-8798-4775-b73f-63b91017538c:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:47:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:48:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:39:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:39:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_5ab116c6-f987-41cc-8bb1-b12a15266d4a:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049626:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_5b1912f0-b32c-444f-a545-b8625deb0f07:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054135:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:47:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:48:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:39:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:39:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_5fa4e319-a46c-49af-8176-0f2ae4775097:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054135:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:20:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_645c57ee-a1b5-4210-badb-721cec73c311:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:14:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_75042a33-767e-4c56-8684-7785d3254c8a:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054135:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:17:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_7970b614-2def-48b4-ad45-321f26bbba64:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50056936:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_9184badd-c116-4a52-b409-97704c612ddf:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:18:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_ae9b5887-a280-4f7e-af9c-fd7447303a63:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b6dc625c-0ee3-48b4-ba9d-e7cf05d63a94:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50050554:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:19:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:20:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:08:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:08:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_cd027caa-2c8f-49fa-9309-e258ea58e77e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:17:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_d9452539-bbc0-4124-bd6d-72a64bf8cc92:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_e505fad4-c74b-4d29-b92d-1b34b0e3d4ea:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:14:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_e7554e44-41e2-4f23-8016-6300e4244f0b:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_f9b062f0-5358-444a-9f6e-1792c73c1d56:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50057963:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_16d31a12-8593-46ff-b27e-26503175481e:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:18:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:21:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50057931:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:05:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:21:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:21:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_58563067-e903-425b-a652-826652963886:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054085:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:15:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_7774aba8-bdb7-4b98-9276-896abe0bc6d3:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50070847:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:20:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:21:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:56:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:57:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:09:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:09:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_91cfbb95-b1a4-49ed-bcff-c9b161aa70bc:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:20:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:21:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:56:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:57:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:09:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:09:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_bd12f6d4-6f9b-43c2-9ef4-feb022e7c187:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_3068db83-85b1-468a-8749-fdd3a9a3ad61:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:15:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_80baa378-7d2c-4a06-bd89-a2ce4442fe74:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:20:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:21:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:56:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:57:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:09:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:09:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_863be9e8-f0d8-4540-bdde-b1c9451a694e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:15:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_f889b75b-363d-4b77-93ae-022c1f738a7a:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_447c8541-4456-4815-89bd-5680fe0f1ed1:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:32:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:32:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:46:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_218a88bd-2996-4268-81cd-b5914030aafe:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:25:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:26:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_510d7025-72c1-4fba-9777-2eefe050a1bb:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:51:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:51:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:04:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:05:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:38:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:39:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_729d76d9-7b51-40fd-9bc8-f0b48d42bd23:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:53:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:07:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:40:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:41:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_9159d80d-6bb8-4468-8685-0912f1f1f515:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:26:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_9719dc5e-88b3-48c6-90b5-46797b1cba94:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:26:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b996ba37-e896-4dca-b614-3559e480d041:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:25:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:26:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_f8294dcb-24ef-445e-a469-bf73e8d56e2e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_00ade0d1-1cd3-4010-8be2-de4fec7bdd5f:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:26:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:32:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:33:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_133a8b6b-e3bf-40f1-985f-fb2fb14dcae9:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50079930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_16367a55-d0c3-40bb-83f0-28c96b612433:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058966:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:32:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:33:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_3302e793-14f4-43cf-ada7-5dbcbb894c42:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_35daf30f-8e1e-43fe-960b-794252c859ff:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058979:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:31:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:31:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_36bf6d8b-42a2-45d5-ad3b-ecc097f518bd:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_37a87d83-54b0-4694-bc76-3feffa7e2458:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:43:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:43:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:41:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:42:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_42782205-d274-48af-be71-0db07352e270:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_636fd5ae-7d10-46df-b07b-7276d39cad42:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:31:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:31:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_6d4088aa-22a6-4006-bf20-534da23e2121:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>16:13:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>16:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_73cf75e0-ec0b-4ba4-a55d-8df5979415d3:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50050554:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:29:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:29:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:14:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:15:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_83f2970f-9bac-4dec-a9b3-b0563bf52a73:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:31:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:31:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_8dfb6d13-84e6-4e75-a1be-6829ad983adb:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:31:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:31:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_97110112-fe97-49c9-b52e-c05e2a087569:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_a645a221-b507-4def-a526-288744eb6991:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049626:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:43:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:43:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:41:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:42:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_aa255d5a-5050-45ce-aef4-bb6b83d14a96:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50057288:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b1078568-95c5-44e5-909f-090a40eb3848:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058506:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>06:00:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>06:00:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:09:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_bc59abe0-8f55-4a69-b342-40ddde3b6c40:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:32:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:33:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_bcf6c893-b021-42e1-b6b7-9b88cddd9585:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:43:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:43:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:41:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:42:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_c6d1cab9-c24e-4e2e-b9b5-2256ae88d601:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:32:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:33:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_ca84fd8a-ee29-4fd0-9097-3a3456875206:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:43:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:43:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:41:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:42:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_dd1a6de8-9c6f-4620-8db7-0296cd5e4014:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49763930:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:43:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:43:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:41:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:42:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_e379630c-eb2c-47d1-b2bd-3c7b0915ea0f:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:32:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:33:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_f27d8cfb-5130-430a-8215-97fdacdb8eb8:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:54:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:54:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:39:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:40:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_fa8296ae-5f7b-4a44-afc8-13c38d7701df:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058506:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:45:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>10:31:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>10:32:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_ff80dec2-60b1-4eb4-81a2-a33df806843e:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054135:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0f35bb63-e65a-4064-a5a9-69e4a6277054:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>16:13:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>16:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054085:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:53:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:07:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:40:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:41:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_80ad3c27-a4bf-4b4e-b336-3ab1dc41910c:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058975:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:25:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:26:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_8767cab4-3e79-4af4-a4ec-4db22017171b:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054085:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:51:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:51:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:04:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:05:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>20:38:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>20:39:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b7d4f6bb-576b-4d72-822a-95b41d4889fc:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058975:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:25:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:26:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_ecc7e283-d349-400a-a3e0-3ebf8b243c3d:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058979:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:13:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>18:26:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>18:27:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>19:13:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>19:14:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_f9510d23-22dc-4e37-8fda-828067a75199:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058975:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_10a5cb5b-481f-43b1-b05b-6ddfba82dade:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:32:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:32:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:46:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50049739:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:53:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:07:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:40:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:41:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_494de028-3e98-466e-9e9d-5698afad4ec2:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49926905:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:32:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:32:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:46:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_65f3653f-b05e-44a8-bd1e-07bbff92bbee:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50058975:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:32:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:32:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:45:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:46:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:19:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:20:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_fa063302-e857-4666-94bb-e037d4d0defd:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_50054085:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_1c1f71a8-6f71-4e0a-9056-6a492909ccd4:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:53:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:53:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:06:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:07:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:40:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:41:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_0fc08d4b-c155-43a5-ac88-d87eb207581b:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:18:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_2b1c5a0a-a49d-4f17-b38f-ddf3d309b70f:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:14:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_870e3251-61c5-42a4-8dc7-6fa83fa518ab:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>09:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>09:17:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_9439ad07-ef40-47c1-97f6-96768ab68660:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b8496acc-bed3-4e83-b947-63dcc85c5713:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>13:27:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>13:28:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:14:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:14:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_e7a54034-77c0-45f7-af31-3401d6595327:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>21:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>21:18:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>22:06:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>22:06:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_efcc661f-9f6c-44f6-9a7f-277f7bb88602:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_0efe6d80-7b1d-48d3-8c49-9939be612c59:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>14:21:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>14:22:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>15:10:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>15:10:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49547597:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+				<ServiceJourney id="FR:ServiceJourney:IDFM_TN_SNCF_b2878c99-29cf-4be4-a255-c0b7fb4e829b:" version="any">
+					<dayTypes>
+						<DayTypeRef ref="FR:DayType:IDFM_TN_49554281:">
+						</DayTypeRef>
+					</dayTypes>
+					<JourneyPatternRef ref="FR:ServiceJourneyPattern:IDFM_TN_SNCF_48136e22-ab50-4bed-a737-90563ba05e25:">
+					</JourneyPatternRef>
+					<OperatorRef ref="FR:Operator:IDFM_800:">
+					</OperatorRef>
+					<passingTimes>
+						<TimetabledPassingTime>
+							<ArrivalTime>07:17:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>07:18:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:03:30</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:04:30</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+						<TimetabledPassingTime>
+							<ArrivalTime>08:16:00</ArrivalTime>
+							<ArrivalDayOffset>0</ArrivalDayOffset>
+							<DepartureTime>08:16:00</DepartureTime>
+							<DepartureDayOffset>0</DepartureDayOffset>
+						</TimetabledPassingTime>
+					</passingTimes>
+				</ServiceJourney>
+			</members>
+		</GeneralFrame>
+	</dataObjects>
+</PublicationDelivery>
