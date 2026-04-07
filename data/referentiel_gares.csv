@@ -1,0 +1,882 @@
+Gare,Frequence_Passages
+La Défense,10182
+Gare Saint-Lazare,8363
+Saint-Michel Notre-Dame,8060
+Châtelet les Halles,6728
+Stade de France Saint-Denis,6636
+Gare du Nord,6615
+Gare de Lyon,6515
+Juvisy,5438
+Saint-Denis,4963
+Châtelet - Les Halles,4858
+Denfert-Rochereau,4511
+Port Royal,4509
+Luxembourg,4509
+Asnières-sur-Seine,4501
+Nation,4454
+Vincennes,4454
+Auber,4454
+Charles de Gaulle - Etoile,4454
+Cité Universitaire,4422
+Val de Fontenay,4413
+Bourg-la-Reine,4371
+Bibliothèque François Mitterrand,4235
+Massy - Palaiseau,4234
+Versailles Chantiers,4117
+Aulnay-sous-Bois,4101
+Paris Gare du Nord,3959
+Neuilly Porte Maillot,3783
+Invalides,3699
+Ermont - Eaubonne,3695
+La Plaine Stade de France,3674
+Houilles - Carrières-sur-Seine,3596
+Musée d'Orsay,3551
+Viroflay Rive Gauche,3485
+Pont de l'Alma,3415
+Champ de Mars Tour Eiffel,3414
+Laplace,3337
+Gentilly,3336
+Arcueil - Cachan,3286
+Bagneux,3286
+Pont Cardinet,3270
+Bécon les Bruyères,3220
+Clichy - Levallois,3198
+La Croix de Berny,3076
+Antony,3076
+Rosa Parks,3006
+Sartrouville,2986
+Villeneuve-Saint-Georges,2978
+Noisy-le-Sec,2954
+Saint-Cloud,2940
+Paris Austerlitz,2917
+Pantin,2916
+Maisons-Alfort - Alfortville,2913
+Créteil Pompadour,2907
+Le Bourget,2904
+Le Vert de Maisons,2903
+Drancy,2902
+Le Blanc-Mesnil,2902
+La Courneuve - Aubervilliers,2902
+Argenteuil,2867
+Maisons-Laffitte,2814
+Magenta,2789
+Haussmann Saint-Lazare,2789
+Nanterre-La-Folie,2788
+Melun,2775
+Corbeil-Essonnes,2757
+Épinay - Villetaneuse,2741
+Nanterre Université,2698
+Saint-Cyr,2649
+Neuilly-Plaisance,2599
+Noisy - Champs,2599
+Torcy,2599
+Noisy-le-Grand - Mont d'Est,2599
+Nanterre - Préfecture,2528
+Aéroport Charles de Gaulle 2 (Terminal 2),2509
+Villiers-le-Bel - Gonesse - Arnouville,2454
+Pont du Garigliano - Hôpital Européen G. Pompidou,2441
+Javel,2441
+Meudon Val Fleury,2440
+Chaville - Vélizy,2440
+Choisy-le-Roi,2415
+Pierrefitte - Stains,2401
+Garges - Sarcelles,2401
+Pontoise,2371
+Noisiel,2349
+Bry-sur-Marne,2344
+Lognes,2337
+Les Ardoines,2310
+Gare Montparnasse,2155
+Rueil-Malmaison,2135
+Gare d'Aulnay-sous-Bois (r. du 11 Novembre),2120
+Massy - Verrières,2096
+Conflans Fin d'Oise,2081
+Gare de l'Est,2081
+Viry-Châtillon,2073
+Saint-Quentin en Yvelines - Montigny-le-Bretonneux,2039
+Puteaux,1996
+Val d'Europe,1978
+Suresnes Mont Valérien,1974
+Paris Gare de Lyon,1906
+Goussainville,1892
+Chelles - Gournay,1887
+Chatou - Croissy,1878
+Le Vésinet - Le Pecq,1878
+Les Vallées,1873
+La Garenne-Colombes,1873
+Boissy-Saint-Léger,1855
+Sucy - Bonneuil,1855
+Le Parc de Saint-Maur,1855
+La Varenne - Chennevières,1855
+Joinville-le-Pont,1855
+Saint-Maur - Créteil,1855
+Nogent-sur-Marne,1855
+Champigny,1855
+Fontenay-sous-Bois,1855
+Bussy-Saint-Georges,1840
+Les Baconnets,1810
+Mantes-la-Jolie,1804
+Chaville Rive Droite,1796
+Sèvres - Ville-d'Avray,1796
+Villiers-sur-Marne - Le Plessis-Trévise,1746
+Saint-Germain-en-Laye,1717
+Brétigny,1702
+Vigneux-sur-Seine,1671
+Montigny - Beauchamp,1667
+Franconville - Le Plessis-Bouchard,1667
+Cernay,1667
+Nanterre Préfecture,1659
+Achères Ville,1627
+Orangis Bois de l'Épine,1625
+Grigny Centre,1625
+Le Bras de Fer,1625
+Conflans-Sainte-Honorine,1623
+Mitry - Claye,1617
+Poissy,1596
+Fontaine Michalon,1585
+Parc de Sceaux,1578
+Le Guichet,1574
+Sevran Beaudottes,1554
+Villepinte,1554
+Saint-Ouen-l'Aumône,1540
+Enghien-les-Bains,1534
+Cergy le Haut,1519
+Cergy Préfecture,1519
+Neuville Université,1519
+Cergy Saint-Christophe,1519
+Val d'Argenteuil,1499
+Gare d'Austerlitz,1499
+Aéroport CDG - Terminal 2EF,1477
+Palaiseau,1476
+Herblay,1474
+Cormeilles-en-Parisis,1444
+Persan - Beaumont,1424
+Issy Val de Seine,1402
+Porchefontaine,1400
+Versailles Château Rive Gauche,1400
+Villeneuve Triage,1393
+Le Val d'Or,1392
+Savigny-sur-Orge,1370
+Épinay-sur-Orge,1370
+Courbevoie,1347
+Sarcelles - Saint-Brice,1345
+Lozère,1344
+Palaiseau - Villebon,1344
+La Hacquinière,1335
+Courcelle-sur-Yvette,1335
+Bures-sur-Yvette,1335
+Saint-Rémy-lès-Chevreuse,1335
+Gif-sur-Yvette,1335
+Saint-Michel-sur-Orge,1322
+Sainte-Geneviève-des-Bois,1322
+Combs-la-Ville - Quincy,1315
+Montgeron - Crosne,1307
+Boussy-Saint-Antoine,1307
+Brunoy,1307
+Yerres,1307
+La Barre Ormesson,1304
+Sceaux,1295
+Robinson,1295
+Fontenay-aux-Roses,1295
+Clamart,1294
+Gagny,1287
+Le Chénay Gagny,1287
+Le Raincy - Villemomble - Montfermeil,1287
+Bondy,1287
+La Frette - Montigny,1285
+Vert Galant,1276
+Villeparisis - Mitry-le-Neuf,1276
+Sevran - Livry,1276
+Nanterre - Université,1254
+Nanterre - Ville,1254
+Ivry-sur-Seine,1220
+Colombes,1201
+Le Stade,1201
+Bois-Colombes,1201
+La Verrière,1197
+Trappes,1197
+Meudon,1192
+Aéroport CDG 1 (Terminal 3) - RER,1190
+Aéroport Charles de Gaulle 1 (Terminal 3),1189
+Vitry-sur-Seine,1180
+Viroflay Rive Droite,1179
+Montreuil,1179
+Versailles Rive Droite,1179
+Saint-Ouen-l'Aumône Liesse,1178
+Pierrelaye,1178
+Champ de Courses d'Enghien,1174
+Rosny-sous-Bois,1172
+Rosny Bois Perrier,1172
+Nogent - Le Perreux,1172
+Sannois,1158
+Savigny-le-Temple - Nandy,1155
+Cesson,1155
+Lieusaint - Moissy,1155
+Le Mée,1155
+Chaville Rive Gauche,1144
+Sèvres Rive Gauche,1144
+Vanves - Malakoff,1142
+Gare de Meaux (Quai A),1131
+Mantes Station,1112
+Louveciennes,1110
+Bougival,1110
+Les Boullereaux Champigny,1109
+Orly Ville,1102
+Les Saules,1102
+Pont de Rungis Aéroport d'Orly,1102
+Valmondois,1090
+Garches - Marnes-la-Coquette,1058
+Vaucresson,1058
+La Celle-Saint-Cloud,1058
+Marly-le-Roi,1058
+Groslay,1057
+Deuil - Montmagny,1057
+Le Vésinet-Centre,1055
+Saint-Nom-la-Bretèche Forêt de Marly,1054
+L'Étang-la-Ville,1054
+Évry-Courcouronnes,1053
+Meaux,1043
+Issy - Val de Seine,1038
+Marne-la-Vallée - Chessy,1028
+Tournan,1004
+Montsoult - Maffliers,998
+Porte de Clichy,995
+Avenue Henri Martin,995
+Avenue Foch,995
+Les Grésillons,986
+Saint-Gratien,986
+Épinay-sur-Seine,986
+Gennevilliers,986
+Saint-Ouen,986
+Avenue du Président Kennedy Maison de Radio France,979
+Boulainvilliers,979
+Plaisir - Grignon,963
+Achères Grand Cormier,961
+Domont,947
+Écouen - Ézanville,947
+Bouffémont - Moisselles,947
+Gare de Sevran-Livry Sud,939
+Gare du Vert Galant,939
+Rambouillet,938
+Péreire Levallois,933
+Marne-la-Vallée Chessy,932
+Bellevue,918
+Parc des expositions,915
+Parc des Expositions,902
+Étampes,897
+Épône - Mézières,885
+Orsay Ville,877
+Nanterre Ville,874
+Gare de Goussainville,873
+Saint-Martin d'Étampes,865
+Ermont Halte,853
+Saint-Leu-la-Forêt,853
+Gros Noyer Saint-Prix,853
+Gare de Mitry-Claye,851
+Ablon,851
+Gare de Villiers-le-Bel Gonesse Arnouville,849
+Gare de Garges Sarcelles,847
+Dourdan,846
+Gare de Villeparisis Mitry-le-Neuf,841
+Villeneuve-le-Roi,837
+Athis-Mons,837
+Le Vésinet - Centre,823
+Champagne-sur-Oise,820
+L'Isle-Adam - Parmain,820
+Lardy,814
+Étréchy,814
+Marolles-en-Hurepoix,814
+Bouray,814
+Ris-Orangis,790
+Grand Bourg,790
+Évry - Val de Seine,790
+La Norville - Saint-Germain-lès-Arpajon,776
+Orry-la-Ville - Coye,771
+Survilliers - Fosses,769
+Arpajon,764
+Breuillet - Bruyères-le-Châtel,764
+Sermaise,764
+Égly,764
+Saint-Chéron,764
+Breuillet Village,764
+Éragny - Neuville,756
+Saint-Ouen-l'Aumône Quartier de l'Église,756
+Gare de Torcy,753
+La Borne Blanche,748
+Gare de Vigneux-sur-Seine,745
+Les Noues,744
+Gare de Sevran Beaudottes,744
+Gare de Villepinte,744
+Louvres,734
+Moret - Veneux-les-Sablons,731
+Fontainebleau - Avon,731
+Bois-le-Roi,731
+Les Mureaux,725
+Vernouillet - Verneuil,725
+Les Yvris Noisy-le-Grand,713
+Orsay - Ville,697
+Gare de Drancy,693
+La Courneuve - Aubervilliers RER,692
+Émerainville - Pontault-Combault,685
+Ozoir-la-Ferrière,685
+Roissy-en-Brie,685
+Gretz-Armainvilliers,685
+Les Essarts-le-Roi,673
+Gare de Saint-Denis RER,668
+Aéroport CDG 1 (Terminal 3) - Roissypole,666
+Gare de Parc des Expositions,666
+Gare de Blanc-Mesnil,656
+Vaucelles,654
+Frépillon,648
+Bessancourt,648
+Méry-sur-Oise,648
+Mériel,648
+Taverny,648
+Fontenay-le-Fleury,645
+Gare de Pierrefitte-Stains,645
+Plaisir - Les Clayes,645
+Villepreux - Les Clayes,645
+Petit Jouy Les Loges,643
+Jouy-en-Josas,641
+Igny,641
+Vauboyen,641
+Bièvres,641
+Les Clairières de Verneuil,635
+Villennes-sur-Seine,635
+Gare de Lieusaint Moissy,629
+Vaires - Torcy,605
+Montereau,605
+Gare du Bourget,601
+Lagny - Thorigny,600
+Trilport,580
+Évry - Courcouronnes,572
+Aubergenville Élisabethville,570
+Andrésy,556
+Le Perray,555
+Coignières,555
+Juziers,552
+Issou - Porcheville,552
+Maurecourt,552
+Meulan - Hardricourt,552
+Vaux-sur-Seine,552
+Thun le Paradis,552
+Triel-sur-Seine,552
+Chanteloup-les-Vignes,552
+Gargenville,552
+Issy,549
+Limay,542
+Chamarande,537
+Montargis,524
+Rungis la Fraternelle,518
+Chemin d'Antony,518
+Château-Thierry,479
+Creil,472
+Thomery,469
+Esbly,463
+Buno - Gironville,448
+Moulin Galant,448
+Ballancourt,442
+Boigneville,442
+Mennecy,442
+Maisse,442
+Malesherbes,442
+La Ferté-Alais,442
+Boutigny,442
+Crépy-en-Valois,441
+Osny,439
+Boissy-l'Aillerie,439
+Villabé,424
+Paris-Bercy Bourgogne - Pays d'Auvergne,423
+Souppes - Château-Landon,418
+Gare de Sartrouville,414
+Dreux,407
+Dordives,404
+Dammartin - Juilly - Saint-Mard,403
+Chartres,402
+Juvisy Gare routière Mairie,394
+Presles - Courcelles,393
+Nointel - Mours,393
+Saint-Fargeau,392
+Vosves,392
+Essonnes Robinson,392
+Ponthierry - Pringy,392
+Montigny-sur-Loing,392
+Maintenon,392
+Le Coudray-Montceaux,392
+Le Plessis Chenet,392
+Boissise-le-Roi,392
+Épernon,392
+Sens,385
+Joigny,385
+Laroche - Migennes,385
+Bourron-Marlotte - Grez,375
+Bagneaux-sur-Loing,375
+Ferrières - Fontenay,375
+Vernon - Giverny,374
+Gare de Melun,367
+Gare de Chamarande,366
+Chaponval,362
+Auvers-sur-Oise,362
+Pont Petit,362
+Épluches,362
+Seugy,361
+Villaines,360
+Belloy - Saint-Martin,360
+Luzarches,360
+Viarmes,360
+Mortcerf,358
+Mouroux,358
+Gare d'Esbly - Quai B,353
+Évreux Normandie,349
+Nanterre - Université RER,349
+Chézy-sur-Marne,348
+Nogent-L'Artaud - Charly,348
+Gare de Yerres,346
+Gare de Boussy Saint-Antoine,346
+Gare de Brunoy,346
+Gare de Combs-la-Ville Quincy,346
+Gare de Lagny Thorigny,335
+Villiers-sur-Marne - Le Plessis-Trévise RER,334
+Changis - Saint-Jean,332
+Saint-Mammès,328
+La Ferté-sous-Jouarre,328
+Gare de Bellevue,327
+Vulaines-sur-Seine - Samoreau,326
+Vernou-sur-Seine,326
+Gare de Lyon - Charolais (Hall 2 - Voie 23),319
+Montfort-l'Amaury - Méré,316
+Houdan,316
+Mareil-sur-Mauldre,315
+Maule,315
+Nézel - Aulnay,315
+Beynes,315
+Nanteuil - Saâcy,311
+Gare de Savigny Nandy,309
+Coulommiers,305
+Marles-en-Brie,305
+Faremoutiers - Pommeuse,305
+Guérard - La Celle-sur-Morin,305
+Marchezais - Broué,304
+Orgerus - Béhoust,301
+Tacoignières - Richebourg,301
+Garancières - La Queue,301
+Longueville,296
+Héricy,291
+Gare de Montgeron,290
+Champagne-sur-Seine,288
+Nemours - Saint-Pierre,288
+Le Plessis-Belleville,284
+Nanteuil-le-Haudouin,284
+Gare d'Epinay-sur-Orge,282
+Gare de Saint-Michel-sur-Orge,282
+Gare de Sainte Geneviève des Bois,282
+Gare de Savigny-sur-Orge RER,282
+Champbenoist Poigny,272
+Gare de Cesson,271
+Gare du Mée-sur-Seine,271
+Gare de Villeneuve-Saint-Georges,271
+La Ferté-Milon,269
+Lizy-sur-Ourcq,269
+Isles - Armentières - Congis,269
+Gare d'Aulnay-sous-Bois,269
+Mareuil-sur-Ourcq,269
+Crouy-sur-Ourcq,269
+Verneuil-l'Étang,264
+Nangis,264
+Provins,264
+Mormant,264
+Sainte-Colombe Septveilles,264
+La Fayette - Dunkerque / Saint-Quentin / Gare du Nord,255
+Villiers - Neauphle - Pontchartrain,253
+Gare de Houilles - Carrières-sur-Seine,251
+Thieux - Nantouillet,235
+Gare de Lyon - Van Gogh,233
+Rue de la Station / Asnières-sur-Seine,233
+Boran-sur-Oise,233
+Précy-sur-Oise,233
+Saint-Leu-d'Esserent,233
+Bruyères-sur-Oise,233
+Gare de Corbeil-Essonnes Zola,227
+Beauvais,226
+Gare de Maisons-Laffitte,226
+Gare Place,225
+Chartrettes,221
+Fontaine-le-Port,221
+Gare de Louvres,221
+La Grande-Paroisse,221
+Livry-sur-Seine,221
+Dourdan la Forêt,221
+Us,218
+Gare Du Nord,217
+Gare de l'Est (Parvis),217
+Mairie / Les Noues,211
+Gare de Viry-Châtillon,209
+Gare d'Étampes,209
+La Borne Blanche (Gare),207
+Gare d'Epône Mézières,202
+Ormoy-Villers,201
+Chantilly - Gouvieux,199
+Chaumont-en-Vexin,199
+Gisors,199
+Chars,199
+Saint-Piat,198
+La Villette Saint-Prest,198
+Jouy,198
+Compans,193
+Gare d'Orry-la-Ville - Coye,190
+Nemours-Saint-Pierre,188
+Gare de Bois-Colombes,185
+Gare de Colombes,185
+Gare de Survilliers Fosses,185
+Boulevard d'Achères / Le Stade,185
+Les Boullereaux - Champigny RER,182
+Nogent-le-Perreux,182
+Rosny-sur-Seine,178
+Bonnières,178
+Cergy Le Haut RER,177
+Gare de Cergy Préfecture - Quai G,177
+Cergy Saint-Christophe RER,177
+Gazeran,177
+Gare des Mureaux,175
+Gare de Roissy-en-Brie,175
+Gare de Juvisy - Gare Routière Condorcet,171
+Gare Routière Mantes-la-Ville (Quai 21-31),169
+Mantes Station / Calmette / Place de l'Europe,168
+Lavilletertre,166
+Trie-Château,166
+Bréval,166
+Bueil,166
+Liancourt-Saint-Pierre,166
+Gare de Saint-Cloud,165
+Montgeroult - Courcelles,164
+Santeuil - Le Perchay,164
+Aubergenville Elisabethville (parvis),162
+Gare de l’Est – rue du 8 mai 1945,156
+Rosny-sous-Bois RER,156
+Gare de Gretz-Armainvilliers,145
+Gare d'Ozoir-la-Ferrière,145
+Aéroport CDG 1 (Terminal 3),142
+Gare de Chelles - Gournay,141
+Gare de Brétigny (Place),140
+Gare Massy Palaiseau (Vilmorin),136
+Gare de Conflans Fin d'Oise,135
+Gare de Grigny Centre,134
+La Fraternelle,134
+Gare de Chemin d'Antony,134
+Gare de Ris-Orangis Bois de l'Epine,134
+Gare de Thiais-Orly / Pont de Rungis,134
+Gare de Massy Verrières,134
+Gare d'Ermont-Eaubonne,128
+Gare de l’Est – rue du Faubourg Saint-Martin,126
+Gare de Chantilly - Gouvieux,123
+Gare d'Argenteuil (gare routière),122
+Gare de Rambouillet - Prud'homme,118
+Gare de Coignières,118
+Gare de Pontault (Place Beilstein),116
+Gare de Tournan,114
+Gare de Neuville Université,111
+Gare d'Argenteuil,110
+Gare de Pontoise (Place du Général de Gaulle),109
+Gare d'Évry-Courcouronnes Centre (niveau 0),108
+Gare du Bras de Fer,108
+Gare de Chartrettes,105
+Gare de Fontaine-le-Port,105
+Gare de Sannois,105
+Gare de Livry,105
+Gare de Champagne-sur-Seine,105
+Gare de Poissy Sud,104
+Gare de Sermaise,102
+Gare de Breuillet Village,102
+Gare de Breuillet - Bruyères-le-Châtel,102
+Gare d'Égly,102
+Gare de Saint-Chéron,102
+Le Vert de Maisons RER,102
+Gare de Dourdan,102
+Gare Route d'Égly / Arpajon,102
+Gare de Noisy-le-Grand - Mont d'Est,101
+Gare de Villeneuve Saint Georges,101
+Gare de Montereau Quai 11,100
+Gare de Meaux,99
+Gare de Villeparisis - Mitry-le-Neuf,98
+Gare de Tournan (Rue Geores Clémenceau),96
+Gabriel Péri / Viroflay Rive Gauche - Droite,96
+Gare de Montgeron-Crosne,95
+Gare routière de Versailles Chantiers - Quai I,93
+Terminal David Douillet / Le Coudray-Montceaux,93
+Fernand Léger / Vosves,93
+Gare de Boissise-le-Roi,93
+Gare de Saint Fargeau,93
+Gare d'Essonnes Robinson,93
+Gare de Sèvres - Ville d'Avray,93
+Gare de Chaville Rive Droite,93
+La Verrière Gare - Quai B,93
+Auneau,92
+Bonneval,92
+Voves,92
+Châteaudun,92
+Le Bourget RER,91
+La Plaine - Stade de France RER,91
+Gare du Nord / La Fayette - Dunkerque,91
+Gare de Nogent-le-Perreux,90
+Les Boullereaux - Champigny,90
+Gare de Val-de-Fontenay,90
+Gare de La Garenne-Colombes,90
+Gare de Lardy,89
+Gare d'Etrechy,89
+Gare de Bouray,89
+Les Yvris Noisy-le-Grand RER,88
+Place de Belgique / Bécon les Bruyères,88
+Saint-Quentin - Gare Routière des Prés,88
+Gare de Vaires - Torcy,88
+Trappes Gare,88
+Gare de Creil,87
+Val de Fontenay RER,84
+Noisy-le-Grand - Mont d'Est RER - Quai 3,83
+Gare de Corbeil-Essonnes (Rue Emile Zola),81
+Bois Perrier RER,80
+Gare de Coulommiers,79
+Angerville,78
+Gare Montereau,78
+Bois Perrier RER - Rosny 2,76
+Champs Elysées - Grand Bourg,75
+Gare Ris-Orangis Val de Ris,75
+Place Coutisson,72
+Gare de Clichy - Levallois,72
+Noisy-le-Sec RER,71
+Gare de La Verrière (Gare routière),70
+Gare la Grande-Paroisse,70
+Gare des Mureaux (A1),70
+Gare routière de Versailles Chantiers,68
+Mairie / L'Etang la Ville - Les Sablons,64
+Gare de La Celle Saint Cloud,64
+Gare de St-Nom-la-Bretèche,64
+Guillerval,63
+Villeneuve-la-Guyard,63
+Villeneuve-sur-Yonne,63
+Champigny-sur-Yonne,63
+Monnerville,63
+République - La Poste / Ecole Militaire,63
+Saint-Julien du Sault,63
+Pont-sur-Yonne,63
+Rue du Puits,62
+Parvis Gare / Poissy,62
+Gare de Villabé,61
+Gare Pompadour,61
+Saint-Quentin - Gare routière des Prés,61
+Gare de Maisons Alfort Alfortville,61
+Gare de Trappes,61
+Gare du Val d'Argenteuil,61
+Gare du Perray en Yvelines,60
+Place Beilstein,59
+Gare des Yvris - Noisy-le-Grand,59
+Gare du Perray-en-Yvelines (all. des Platanes),58
+Paris Saint-Lazare,58
+Gare de Puteaux,58
+Étigny - Véron,57
+Évry Val de Seine,57
+Gare de Vaucresson,56
+Gare SNCF / Nangis,56
+Gare de Versailles - Rive Droite,56
+Gare SNCF Quai 4,56
+Athis-Mons RER,55
+Gare de Villeneuve-le-Roi,55
+Gare de Pierrefitte - Stains RER,55
+Les Ardoines RER,55
+Garges - Sarcelles RER,55
+Gare SNCF,53
+Rue de l'Aigle / Les Vallées / Lycée Albert Camus,53
+La Mare / Le Chénay,53
+Gagny RER,53
+Gare du Raincy Villemomble Montfermeil,53
+Victor Hugo / Boissy-l'Aillerie,52
+Gare d'Osny (D92),52
+Gare de Cormeilles-en-Parisis,51
+Gare de Marolles Centre Commercial,51
+Gare de Herblay,51
+Gare d'Esbly,49
+Pont de Levallois - Bécon Métro,49
+Gare de Chaville Rive Gauche,48
+Gare de Villiers Neauphle Pontchartrain,48
+Vigne Blanche,48
+Gare des Clairières de Verneuil,48
+Sablons,48
+Gare de Vanves - Malakoff,48
+Gare de Sèvres - Rive Gauche,48
+Gare de Montreuil,48
+Place Verte / Villennes-sur-Seine,48
+Gare de Moret - Veneux les Sablons,47
+Gare Routière de Mantes-la-Ville - Quai 21,47
+Maison des Associations / Compans,46
+Gare du Mont-Valérien,46
+Salvador Allendé / La Norville - Saint-Germain-lès-Arpajon,46
+Eglise / Trilport,46
+Gare du Parc des Expositions,45
+Roissypole - Aéroport CDG1 (B3),45
+Gare de Longueville,44
+Salvador Allende / La Norville - Saint-Germain-lès-Arpajon,44
+Sainte-Colombe Septveilles / Place du Général de Gaulle,44
+Pantin RER - Mairie,44
+Gare de Mormant,44
+Gare de Verneuil-l'Etang,44
+Gare Morêt / Veneux-les-Sablons,44
+République Gare Saint-Cyr,44
+République - La Poste,44
+Gare de Marly-Le-Roi - Parvis,44
+Calmette / Mantes Station,43
+Gare de Crépy-en-Valois,42
+Gare de Dammartin - Juilly - Saint-Mard,42
+Maisons-Alfort - Alfortville RER,41
+Gare de Créteil Pompadour,41
+Gare d'Ablon,41
+"Gare de Fontainebleau, Avon (Quai 7)",40
+Gare de Saint-Mammès,39
+Gare du Mée,38
+Cesson Gare,38
+Gare de Marolles-en-Hurepoix Centre Commercial,38
+Gare de Saint-Martin d'Étampes,38
+Mairie,37
+Gare de Chaumont-en-Vexin,37
+Gare de Gisors,37
+Gare du Blanc-Mesnil,37
+Verdun / Saint-Ouen-l'Aumône Quartier de l'Église,37
+Varsovie / Bondy,37
+Centre Ville / Chars,37
+Jean Jaurès - Vernouillet,37
+Gare de Lagny-Thorigny,36
+Gare de Champbenoist Poigny,36
+Choisy-le-Roi RER,36
+Gare de La Grande-Paroisse,35
+Aubergenville Elisabethville,35
+Gare de Héricy,35
+Gare de Vernouillet-Verneuil (2A),35
+Gare d'Ormoy-Villers,34
+Parc des Expositions RER,33
+Roissypole - Aéroport CDG1 (B1),33
+La Défense (Terminal Jules Verne),33
+Gare de Garches - Marnes La Coquette,32
+Gare d'Éragny - Neuville,32
+Gare de Bois le Roi,32
+Gare de Ponthierry-Pringy,32
+Gare de Ponthierry Pringy,31
+Gabrielle d'Estrées / Rue du Puits,31
+Gare de Cernay,30
+Mairie / Saint-Ouen-l'Aumône,30
+Gare de Montigny - Beauchamp,30
+Gare de Pierrelaye,30
+Gare d'Epinay Villetaneuse,30
+Gare de Franconville,30
+Gare Ponthierry-Pringy,30
+Gare de Val d'Europe,30
+Gare de Marles-en-Brie,28
+Gare de Pontoise,28
+Bobigny - Pablo Picasso,27
+Gare de La Ferté-sous-Jouarre (Quai B),26
+Gare Routière Sud,26
+Gare du Bras de Fer Evry Génopole,26
+Gare d'Evry-Courcouronnes Centre,26
+La Défense (Calder - Miro),25
+Gare de Marles,25
+Gare d'Asnières,24
+Gare de Garches - Marnes-La-Coquette,24
+Gare d'Ermont Eaubonne,23
+Gare de Liesse - Quai F,23
+Gare de Souppes-sur-Loing Parvis,22
+Rue de l'Aigle / Les Vallées,22
+Gare de Bagneaux-sur-Loing,22
+Gare de Ferrières - Fontenay,22
+Gare Bourron,22
+Gare de Nanteuil Saâcy,21
+Gare de La Ferté-sous-Jouarre,20
+Gare de Marly-le-Roi - Bèque,20
+Gare de Château-Thierry,20
+Paris Montparnasse,20
+Paris Est,20
+Gare de Choisy-le-Roi (av. Louis Luc),19
+Gare de Clamart,18
+Gare d'Evry Val de Seine,18
+Gare de Champ de Courses d'Enghien,16
+Gare de Nanteuil - Sâacy,16
+Gare d'Enghien-les-Bains,16
+Varsovie / Gare de Bondy RER,16
+Gare de Changis Saint-Jean,16
+Place de la Barre,16
+Deuil Montmagny,14
+Pôle Lafarge / Limay,14
+Gare de Groslay,14
+Gare de Sarcelles - Saint-Brice,14
+Gare de Courbevoie,13
+Gare de Vernouillet-Verneuil,13
+Gare de Suresnes - Mont Valérien,12
+Gare de Provins,11
+Gare de Fontainebleau Avon (Gare routière),11
+Gare de Cormeilles en Parisis,10
+Gare de Bois-le-Roi,9
+Gare de Persan - Beaumont,9
+Gare de Nangis,8
+Gare d'Issou - Porcheville,8
+Gare Souppes Parvis,7
+Nemours Saint-Pierre / Gare Carnot SNCF,7
+Gare de Saint-Ouen-l'Aumône - Liesse,7
+Gare de Plaisir Grignon,7
+Gare de Montargis,7
+Gare de Taverny,6
+Le Moulin,6
+Lavoir / Issou - Porcheville,6
+Mairie - Gare / L'Isle-Adam - Parmain,6
+Place de la Libération,6
+Gare de Boigneville,6
+Gare de Boutigny,6
+Gare de Mennecy (Place),6
+Gare de Ballancourt,6
+Mairie de Mériel / Mériel,6
+Gare de Bessancourt,6
+Malesherbes (Rue de la Gare),6
+Gare de Champagne-sur-Oise,6
+Gare de la Ferté-Alais,6
+Méry-sur-Oise / Camille Plaquet,6
+Gare de Frépillon,6
+Gare de Valmondois,6
+Gare de Maisse,6
+Gare de Maule,5
+Gare de Montigny-sur-Loing,5
+Gare de Beynes,5
+Maurice Cayen,5
+Éragny - Neuville Gare,5
+Gare de Nézel - Aulnay,5
+Mairie / Gargenville,4
+Gare de Houdan,4
+Montsoult Maffliers,4
+Gare de Dreux,4
+Gare d'Écouen Ézanville,4
+Boulevard Thiers - Gare de Thun le Paradis,4
+Viaduc / Maurecourt,4
+Carpe qui tête / Juziers,4
+Senet / Triel-sur-Seine,4
+Gare de Bouffémont Moisselles,4
+Cacao Barry / Meulan Hardricourt,4
+Gare de Domont,4
+Gare de Plaisir Grignon - quai 3,4
+Gare de Chanteloup-les-Vignes,4
+Mairie / Vaux-sur-Seine,4
+Gare de Montfort l'Amaury - Méré,4
+Gare de Garancières - La Queue,3
+Place de la Gare / Villiers - Neauphle - Pontchartrain,3
+Gare d'Achères Ville,3
+Gare de Nointel - Mours (Avenue de la Gare),3
+Gare d'Orgerus Béhoust,3
+Gare de Cergy-le-Haut,3
+Gare de Tacoignières Richebourg,3
+Gare de Cergy Saint-Christophe,3
+Gare de Presles-Courcelles,3
+Gare de Cergy Préfecture (I - O),3
+Gare de Jouy-en-Josas,2
+Gare Routière des Clayes,2
+Gare d'Igny,2
+Gare de Vauboyen,2
+Gare de Fontenay-le-Fleury,2
+Gare de Plaisir-Les Clayes,2
+Gare de Bièvres,2
+Gare de Viarmes,1
+Gare de Belloy Saint-Martin,1
+Gare de Luzarches,1
+Le Beau Jay / Villaines,1
