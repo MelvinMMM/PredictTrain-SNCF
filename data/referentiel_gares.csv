@@ -1,882 +1,3021 @@
 Gare,Frequence_Passages
-La Défense,10182
-Gare Saint-Lazare,8363
-Saint-Michel Notre-Dame,8060
-Châtelet les Halles,6728
-Stade de France Saint-Denis,6636
-Gare du Nord,6615
-Gare de Lyon,6515
-Juvisy,5438
-Saint-Denis,4963
-Châtelet - Les Halles,4858
-Denfert-Rochereau,4511
-Port Royal,4509
-Luxembourg,4509
-Asnières-sur-Seine,4501
-Nation,4454
-Vincennes,4454
-Auber,4454
-Charles de Gaulle - Etoile,4454
-Cité Universitaire,4422
-Val de Fontenay,4413
-Bourg-la-Reine,4371
-Bibliothèque François Mitterrand,4235
-Massy - Palaiseau,4234
-Versailles Chantiers,4117
-Aulnay-sous-Bois,4101
-Paris Gare du Nord,3959
-Neuilly Porte Maillot,3783
-Invalides,3699
-Ermont - Eaubonne,3695
-La Plaine Stade de France,3674
-Houilles - Carrières-sur-Seine,3596
-Musée d'Orsay,3551
-Viroflay Rive Gauche,3485
-Pont de l'Alma,3415
-Champ de Mars Tour Eiffel,3414
-Laplace,3337
-Gentilly,3336
-Arcueil - Cachan,3286
-Bagneux,3286
-Pont Cardinet,3270
-Bécon les Bruyères,3220
-Clichy - Levallois,3198
-La Croix de Berny,3076
-Antony,3076
-Rosa Parks,3006
-Sartrouville,2986
-Villeneuve-Saint-Georges,2978
-Noisy-le-Sec,2954
-Saint-Cloud,2940
-Paris Austerlitz,2917
-Pantin,2916
-Maisons-Alfort - Alfortville,2913
-Créteil Pompadour,2907
-Le Bourget,2904
-Le Vert de Maisons,2903
-Drancy,2902
-Le Blanc-Mesnil,2902
-La Courneuve - Aubervilliers,2902
-Argenteuil,2867
-Maisons-Laffitte,2814
-Magenta,2789
-Haussmann Saint-Lazare,2789
-Nanterre-La-Folie,2788
-Melun,2775
-Corbeil-Essonnes,2757
-Épinay - Villetaneuse,2741
-Nanterre Université,2698
-Saint-Cyr,2649
-Neuilly-Plaisance,2599
-Noisy - Champs,2599
-Torcy,2599
-Noisy-le-Grand - Mont d'Est,2599
-Nanterre - Préfecture,2528
-Aéroport Charles de Gaulle 2 (Terminal 2),2509
-Villiers-le-Bel - Gonesse - Arnouville,2454
-Pont du Garigliano - Hôpital Européen G. Pompidou,2441
-Javel,2441
-Meudon Val Fleury,2440
-Chaville - Vélizy,2440
-Choisy-le-Roi,2415
-Pierrefitte - Stains,2401
-Garges - Sarcelles,2401
-Pontoise,2371
-Noisiel,2349
-Bry-sur-Marne,2344
-Lognes,2337
-Les Ardoines,2310
-Gare Montparnasse,2155
-Rueil-Malmaison,2135
-Gare d'Aulnay-sous-Bois (r. du 11 Novembre),2120
-Massy - Verrières,2096
-Conflans Fin d'Oise,2081
-Gare de l'Est,2081
-Viry-Châtillon,2073
-Saint-Quentin en Yvelines - Montigny-le-Bretonneux,2039
-Puteaux,1996
-Val d'Europe,1978
-Suresnes Mont Valérien,1974
-Paris Gare de Lyon,1906
-Goussainville,1892
-Chelles - Gournay,1887
-Chatou - Croissy,1878
-Le Vésinet - Le Pecq,1878
-Les Vallées,1873
-La Garenne-Colombes,1873
-Boissy-Saint-Léger,1855
-Sucy - Bonneuil,1855
-Le Parc de Saint-Maur,1855
-La Varenne - Chennevières,1855
-Joinville-le-Pont,1855
-Saint-Maur - Créteil,1855
-Nogent-sur-Marne,1855
-Champigny,1855
-Fontenay-sous-Bois,1855
-Bussy-Saint-Georges,1840
-Les Baconnets,1810
-Mantes-la-Jolie,1804
-Chaville Rive Droite,1796
-Sèvres - Ville-d'Avray,1796
-Villiers-sur-Marne - Le Plessis-Trévise,1746
-Saint-Germain-en-Laye,1717
-Brétigny,1702
-Vigneux-sur-Seine,1671
-Montigny - Beauchamp,1667
-Franconville - Le Plessis-Bouchard,1667
-Cernay,1667
-Nanterre Préfecture,1659
-Achères Ville,1627
-Orangis Bois de l'Épine,1625
-Grigny Centre,1625
-Le Bras de Fer,1625
-Conflans-Sainte-Honorine,1623
-Mitry - Claye,1617
-Poissy,1596
-Fontaine Michalon,1585
-Parc de Sceaux,1578
-Le Guichet,1574
-Sevran Beaudottes,1554
-Villepinte,1554
-Saint-Ouen-l'Aumône,1540
-Enghien-les-Bains,1534
-Cergy le Haut,1519
-Cergy Préfecture,1519
-Neuville Université,1519
-Cergy Saint-Christophe,1519
-Val d'Argenteuil,1499
-Gare d'Austerlitz,1499
-Aéroport CDG - Terminal 2EF,1477
-Palaiseau,1476
-Herblay,1474
-Cormeilles-en-Parisis,1444
-Persan - Beaumont,1424
-Issy Val de Seine,1402
-Porchefontaine,1400
-Versailles Château Rive Gauche,1400
-Villeneuve Triage,1393
-Le Val d'Or,1392
-Savigny-sur-Orge,1370
-Épinay-sur-Orge,1370
-Courbevoie,1347
-Sarcelles - Saint-Brice,1345
-Lozère,1344
-Palaiseau - Villebon,1344
-La Hacquinière,1335
-Courcelle-sur-Yvette,1335
-Bures-sur-Yvette,1335
-Saint-Rémy-lès-Chevreuse,1335
-Gif-sur-Yvette,1335
-Saint-Michel-sur-Orge,1322
-Sainte-Geneviève-des-Bois,1322
-Combs-la-Ville - Quincy,1315
-Montgeron - Crosne,1307
-Boussy-Saint-Antoine,1307
-Brunoy,1307
-Yerres,1307
-La Barre Ormesson,1304
-Sceaux,1295
-Robinson,1295
-Fontenay-aux-Roses,1295
-Clamart,1294
-Gagny,1287
-Le Chénay Gagny,1287
-Le Raincy - Villemomble - Montfermeil,1287
-Bondy,1287
-La Frette - Montigny,1285
-Vert Galant,1276
-Villeparisis - Mitry-le-Neuf,1276
-Sevran - Livry,1276
-Nanterre - Université,1254
-Nanterre - Ville,1254
-Ivry-sur-Seine,1220
-Colombes,1201
-Le Stade,1201
-Bois-Colombes,1201
-La Verrière,1197
-Trappes,1197
-Meudon,1192
-Aéroport CDG 1 (Terminal 3) - RER,1190
-Aéroport Charles de Gaulle 1 (Terminal 3),1189
-Vitry-sur-Seine,1180
-Viroflay Rive Droite,1179
-Montreuil,1179
-Versailles Rive Droite,1179
-Saint-Ouen-l'Aumône Liesse,1178
-Pierrelaye,1178
-Champ de Courses d'Enghien,1174
-Rosny-sous-Bois,1172
-Rosny Bois Perrier,1172
-Nogent - Le Perreux,1172
-Sannois,1158
-Savigny-le-Temple - Nandy,1155
-Cesson,1155
-Lieusaint - Moissy,1155
-Le Mée,1155
-Chaville Rive Gauche,1144
-Sèvres Rive Gauche,1144
-Vanves - Malakoff,1142
-Gare de Meaux (Quai A),1131
-Mantes Station,1112
-Louveciennes,1110
-Bougival,1110
-Les Boullereaux Champigny,1109
-Orly Ville,1102
-Les Saules,1102
-Pont de Rungis Aéroport d'Orly,1102
-Valmondois,1090
-Garches - Marnes-la-Coquette,1058
-Vaucresson,1058
-La Celle-Saint-Cloud,1058
-Marly-le-Roi,1058
-Groslay,1057
-Deuil - Montmagny,1057
-Le Vésinet-Centre,1055
-Saint-Nom-la-Bretèche Forêt de Marly,1054
-L'Étang-la-Ville,1054
-Évry-Courcouronnes,1053
-Meaux,1043
-Issy - Val de Seine,1038
-Marne-la-Vallée - Chessy,1028
-Tournan,1004
-Montsoult - Maffliers,998
-Porte de Clichy,995
-Avenue Henri Martin,995
-Avenue Foch,995
-Les Grésillons,986
-Saint-Gratien,986
-Épinay-sur-Seine,986
-Gennevilliers,986
-Saint-Ouen,986
-Avenue du Président Kennedy Maison de Radio France,979
-Boulainvilliers,979
-Plaisir - Grignon,963
-Achères Grand Cormier,961
-Domont,947
-Écouen - Ézanville,947
-Bouffémont - Moisselles,947
-Gare de Sevran-Livry Sud,939
-Gare du Vert Galant,939
-Rambouillet,938
-Péreire Levallois,933
-Marne-la-Vallée Chessy,932
-Bellevue,918
-Parc des expositions,915
-Parc des Expositions,902
-Étampes,897
-Épône - Mézières,885
-Orsay Ville,877
-Nanterre Ville,874
-Gare de Goussainville,873
-Saint-Martin d'Étampes,865
-Ermont Halte,853
-Saint-Leu-la-Forêt,853
-Gros Noyer Saint-Prix,853
-Gare de Mitry-Claye,851
-Ablon,851
-Gare de Villiers-le-Bel Gonesse Arnouville,849
-Gare de Garges Sarcelles,847
-Dourdan,846
-Gare de Villeparisis Mitry-le-Neuf,841
-Villeneuve-le-Roi,837
-Athis-Mons,837
-Le Vésinet - Centre,823
-Champagne-sur-Oise,820
-L'Isle-Adam - Parmain,820
-Lardy,814
-Étréchy,814
-Marolles-en-Hurepoix,814
-Bouray,814
-Ris-Orangis,790
-Grand Bourg,790
-Évry - Val de Seine,790
-La Norville - Saint-Germain-lès-Arpajon,776
-Orry-la-Ville - Coye,771
-Survilliers - Fosses,769
-Arpajon,764
-Breuillet - Bruyères-le-Châtel,764
-Sermaise,764
-Égly,764
-Saint-Chéron,764
-Breuillet Village,764
-Éragny - Neuville,756
-Saint-Ouen-l'Aumône Quartier de l'Église,756
-Gare de Torcy,753
-La Borne Blanche,748
-Gare de Vigneux-sur-Seine,745
-Les Noues,744
-Gare de Sevran Beaudottes,744
-Gare de Villepinte,744
-Louvres,734
-Moret - Veneux-les-Sablons,731
-Fontainebleau - Avon,731
-Bois-le-Roi,731
-Les Mureaux,725
-Vernouillet - Verneuil,725
-Les Yvris Noisy-le-Grand,713
-Orsay - Ville,697
-Gare de Drancy,693
-La Courneuve - Aubervilliers RER,692
-Émerainville - Pontault-Combault,685
-Ozoir-la-Ferrière,685
-Roissy-en-Brie,685
-Gretz-Armainvilliers,685
-Les Essarts-le-Roi,673
-Gare de Saint-Denis RER,668
-Aéroport CDG 1 (Terminal 3) - Roissypole,666
-Gare de Parc des Expositions,666
-Gare de Blanc-Mesnil,656
-Vaucelles,654
-Frépillon,648
-Bessancourt,648
-Méry-sur-Oise,648
-Mériel,648
-Taverny,648
-Fontenay-le-Fleury,645
-Gare de Pierrefitte-Stains,645
-Plaisir - Les Clayes,645
-Villepreux - Les Clayes,645
-Petit Jouy Les Loges,643
-Jouy-en-Josas,641
-Igny,641
-Vauboyen,641
-Bièvres,641
-Les Clairières de Verneuil,635
-Villennes-sur-Seine,635
-Gare de Lieusaint Moissy,629
-Vaires - Torcy,605
-Montereau,605
-Gare du Bourget,601
-Lagny - Thorigny,600
-Trilport,580
-Évry - Courcouronnes,572
-Aubergenville Élisabethville,570
-Andrésy,556
-Le Perray,555
-Coignières,555
-Juziers,552
-Issou - Porcheville,552
-Maurecourt,552
-Meulan - Hardricourt,552
-Vaux-sur-Seine,552
-Thun le Paradis,552
-Triel-sur-Seine,552
-Chanteloup-les-Vignes,552
-Gargenville,552
-Issy,549
-Limay,542
-Chamarande,537
-Montargis,524
-Rungis la Fraternelle,518
-Chemin d'Antony,518
-Château-Thierry,479
-Creil,472
-Thomery,469
-Esbly,463
-Buno - Gironville,448
-Moulin Galant,448
-Ballancourt,442
-Boigneville,442
-Mennecy,442
-Maisse,442
-Malesherbes,442
-La Ferté-Alais,442
-Boutigny,442
-Crépy-en-Valois,441
-Osny,439
-Boissy-l'Aillerie,439
-Villabé,424
-Paris-Bercy Bourgogne - Pays d'Auvergne,423
-Souppes - Château-Landon,418
-Gare de Sartrouville,414
-Dreux,407
-Dordives,404
-Dammartin - Juilly - Saint-Mard,403
-Chartres,402
-Juvisy Gare routière Mairie,394
-Presles - Courcelles,393
-Nointel - Mours,393
-Saint-Fargeau,392
-Vosves,392
-Essonnes Robinson,392
-Ponthierry - Pringy,392
-Montigny-sur-Loing,392
-Maintenon,392
-Le Coudray-Montceaux,392
-Le Plessis Chenet,392
-Boissise-le-Roi,392
-Épernon,392
-Sens,385
-Joigny,385
-Laroche - Migennes,385
-Bourron-Marlotte - Grez,375
-Bagneaux-sur-Loing,375
-Ferrières - Fontenay,375
-Vernon - Giverny,374
-Gare de Melun,367
-Gare de Chamarande,366
-Chaponval,362
-Auvers-sur-Oise,362
-Pont Petit,362
-Épluches,362
-Seugy,361
-Villaines,360
-Belloy - Saint-Martin,360
-Luzarches,360
-Viarmes,360
-Mortcerf,358
-Mouroux,358
-Gare d'Esbly - Quai B,353
-Évreux Normandie,349
-Nanterre - Université RER,349
-Chézy-sur-Marne,348
-Nogent-L'Artaud - Charly,348
-Gare de Yerres,346
-Gare de Boussy Saint-Antoine,346
-Gare de Brunoy,346
-Gare de Combs-la-Ville Quincy,346
-Gare de Lagny Thorigny,335
-Villiers-sur-Marne - Le Plessis-Trévise RER,334
-Changis - Saint-Jean,332
-Saint-Mammès,328
-La Ferté-sous-Jouarre,328
-Gare de Bellevue,327
-Vulaines-sur-Seine - Samoreau,326
-Vernou-sur-Seine,326
-Gare de Lyon - Charolais (Hall 2 - Voie 23),319
-Montfort-l'Amaury - Méré,316
-Houdan,316
-Mareil-sur-Mauldre,315
-Maule,315
-Nézel - Aulnay,315
-Beynes,315
-Nanteuil - Saâcy,311
-Gare de Savigny Nandy,309
-Coulommiers,305
-Marles-en-Brie,305
-Faremoutiers - Pommeuse,305
-Guérard - La Celle-sur-Morin,305
-Marchezais - Broué,304
-Orgerus - Béhoust,301
-Tacoignières - Richebourg,301
-Garancières - La Queue,301
-Longueville,296
-Héricy,291
-Gare de Montgeron,290
-Champagne-sur-Seine,288
-Nemours - Saint-Pierre,288
-Le Plessis-Belleville,284
-Nanteuil-le-Haudouin,284
-Gare d'Epinay-sur-Orge,282
-Gare de Saint-Michel-sur-Orge,282
-Gare de Sainte Geneviève des Bois,282
-Gare de Savigny-sur-Orge RER,282
-Champbenoist Poigny,272
-Gare de Cesson,271
-Gare du Mée-sur-Seine,271
-Gare de Villeneuve-Saint-Georges,271
-La Ferté-Milon,269
-Lizy-sur-Ourcq,269
-Isles - Armentières - Congis,269
-Gare d'Aulnay-sous-Bois,269
-Mareuil-sur-Ourcq,269
-Crouy-sur-Ourcq,269
-Verneuil-l'Étang,264
-Nangis,264
-Provins,264
-Mormant,264
-Sainte-Colombe Septveilles,264
-La Fayette - Dunkerque / Saint-Quentin / Gare du Nord,255
-Villiers - Neauphle - Pontchartrain,253
-Gare de Houilles - Carrières-sur-Seine,251
-Thieux - Nantouillet,235
-Gare de Lyon - Van Gogh,233
-Rue de la Station / Asnières-sur-Seine,233
-Boran-sur-Oise,233
-Précy-sur-Oise,233
-Saint-Leu-d'Esserent,233
-Bruyères-sur-Oise,233
-Gare de Corbeil-Essonnes Zola,227
-Beauvais,226
-Gare de Maisons-Laffitte,226
-Gare Place,225
-Chartrettes,221
-Fontaine-le-Port,221
-Gare de Louvres,221
-La Grande-Paroisse,221
-Livry-sur-Seine,221
-Dourdan la Forêt,221
-Us,218
-Gare Du Nord,217
-Gare de l'Est (Parvis),217
-Mairie / Les Noues,211
-Gare de Viry-Châtillon,209
-Gare d'Étampes,209
-La Borne Blanche (Gare),207
-Gare d'Epône Mézières,202
-Ormoy-Villers,201
-Chantilly - Gouvieux,199
-Chaumont-en-Vexin,199
-Gisors,199
-Chars,199
-Saint-Piat,198
-La Villette Saint-Prest,198
-Jouy,198
-Compans,193
-Gare d'Orry-la-Ville - Coye,190
-Nemours-Saint-Pierre,188
-Gare de Bois-Colombes,185
-Gare de Colombes,185
-Gare de Survilliers Fosses,185
-Boulevard d'Achères / Le Stade,185
-Les Boullereaux - Champigny RER,182
-Nogent-le-Perreux,182
-Rosny-sur-Seine,178
-Bonnières,178
-Cergy Le Haut RER,177
-Gare de Cergy Préfecture - Quai G,177
-Cergy Saint-Christophe RER,177
-Gazeran,177
-Gare des Mureaux,175
-Gare de Roissy-en-Brie,175
-Gare de Juvisy - Gare Routière Condorcet,171
-Gare Routière Mantes-la-Ville (Quai 21-31),169
-Mantes Station / Calmette / Place de l'Europe,168
-Lavilletertre,166
-Trie-Château,166
-Bréval,166
-Bueil,166
-Liancourt-Saint-Pierre,166
-Gare de Saint-Cloud,165
-Montgeroult - Courcelles,164
-Santeuil - Le Perchay,164
-Aubergenville Elisabethville (parvis),162
-Gare de l’Est – rue du 8 mai 1945,156
-Rosny-sous-Bois RER,156
-Gare de Gretz-Armainvilliers,145
-Gare d'Ozoir-la-Ferrière,145
-Aéroport CDG 1 (Terminal 3),142
-Gare de Chelles - Gournay,141
-Gare de Brétigny (Place),140
-Gare Massy Palaiseau (Vilmorin),136
-Gare de Conflans Fin d'Oise,135
-Gare de Grigny Centre,134
-La Fraternelle,134
-Gare de Chemin d'Antony,134
-Gare de Ris-Orangis Bois de l'Epine,134
-Gare de Thiais-Orly / Pont de Rungis,134
-Gare de Massy Verrières,134
-Gare d'Ermont-Eaubonne,128
-Gare de l’Est – rue du Faubourg Saint-Martin,126
-Gare de Chantilly - Gouvieux,123
-Gare d'Argenteuil (gare routière),122
-Gare de Rambouillet - Prud'homme,118
-Gare de Coignières,118
-Gare de Pontault (Place Beilstein),116
-Gare de Tournan,114
-Gare de Neuville Université,111
-Gare d'Argenteuil,110
-Gare de Pontoise (Place du Général de Gaulle),109
-Gare d'Évry-Courcouronnes Centre (niveau 0),108
-Gare du Bras de Fer,108
-Gare de Chartrettes,105
-Gare de Fontaine-le-Port,105
-Gare de Sannois,105
-Gare de Livry,105
-Gare de Champagne-sur-Seine,105
-Gare de Poissy Sud,104
-Gare de Sermaise,102
-Gare de Breuillet Village,102
-Gare de Breuillet - Bruyères-le-Châtel,102
-Gare d'Égly,102
-Gare de Saint-Chéron,102
-Le Vert de Maisons RER,102
-Gare de Dourdan,102
-Gare Route d'Égly / Arpajon,102
-Gare de Noisy-le-Grand - Mont d'Est,101
-Gare de Villeneuve Saint Georges,101
-Gare de Montereau Quai 11,100
-Gare de Meaux,99
-Gare de Villeparisis - Mitry-le-Neuf,98
-Gare de Tournan (Rue Geores Clémenceau),96
-Gabriel Péri / Viroflay Rive Gauche - Droite,96
-Gare de Montgeron-Crosne,95
-Gare routière de Versailles Chantiers - Quai I,93
-Terminal David Douillet / Le Coudray-Montceaux,93
-Fernand Léger / Vosves,93
-Gare de Boissise-le-Roi,93
-Gare de Saint Fargeau,93
-Gare d'Essonnes Robinson,93
-Gare de Sèvres - Ville d'Avray,93
-Gare de Chaville Rive Droite,93
-La Verrière Gare - Quai B,93
-Auneau,92
-Bonneval,92
-Voves,92
-Châteaudun,92
-Le Bourget RER,91
-La Plaine - Stade de France RER,91
-Gare du Nord / La Fayette - Dunkerque,91
-Gare de Nogent-le-Perreux,90
-Les Boullereaux - Champigny,90
-Gare de Val-de-Fontenay,90
-Gare de La Garenne-Colombes,90
-Gare de Lardy,89
-Gare d'Etrechy,89
-Gare de Bouray,89
-Les Yvris Noisy-le-Grand RER,88
-Place de Belgique / Bécon les Bruyères,88
-Saint-Quentin - Gare Routière des Prés,88
-Gare de Vaires - Torcy,88
-Trappes Gare,88
-Gare de Creil,87
-Val de Fontenay RER,84
-Noisy-le-Grand - Mont d'Est RER - Quai 3,83
-Gare de Corbeil-Essonnes (Rue Emile Zola),81
-Bois Perrier RER,80
-Gare de Coulommiers,79
-Angerville,78
-Gare Montereau,78
-Bois Perrier RER - Rosny 2,76
-Champs Elysées - Grand Bourg,75
-Gare Ris-Orangis Val de Ris,75
-Place Coutisson,72
-Gare de Clichy - Levallois,72
-Noisy-le-Sec RER,71
-Gare de La Verrière (Gare routière),70
-Gare la Grande-Paroisse,70
-Gare des Mureaux (A1),70
-Gare routière de Versailles Chantiers,68
-Mairie / L'Etang la Ville - Les Sablons,64
-Gare de La Celle Saint Cloud,64
-Gare de St-Nom-la-Bretèche,64
-Guillerval,63
-Villeneuve-la-Guyard,63
-Villeneuve-sur-Yonne,63
-Champigny-sur-Yonne,63
-Monnerville,63
-République - La Poste / Ecole Militaire,63
-Saint-Julien du Sault,63
-Pont-sur-Yonne,63
-Rue du Puits,62
-Parvis Gare / Poissy,62
-Gare de Villabé,61
-Gare Pompadour,61
-Saint-Quentin - Gare routière des Prés,61
-Gare de Maisons Alfort Alfortville,61
-Gare de Trappes,61
-Gare du Val d'Argenteuil,61
-Gare du Perray en Yvelines,60
-Place Beilstein,59
-Gare des Yvris - Noisy-le-Grand,59
-Gare du Perray-en-Yvelines (all. des Platanes),58
-Paris Saint-Lazare,58
-Gare de Puteaux,58
-Étigny - Véron,57
-Évry Val de Seine,57
-Gare de Vaucresson,56
-Gare SNCF / Nangis,56
-Gare de Versailles - Rive Droite,56
-Gare SNCF Quai 4,56
-Athis-Mons RER,55
-Gare de Villeneuve-le-Roi,55
-Gare de Pierrefitte - Stains RER,55
-Les Ardoines RER,55
-Garges - Sarcelles RER,55
-Gare SNCF,53
-Rue de l'Aigle / Les Vallées / Lycée Albert Camus,53
-La Mare / Le Chénay,53
-Gagny RER,53
-Gare du Raincy Villemomble Montfermeil,53
-Victor Hugo / Boissy-l'Aillerie,52
-Gare d'Osny (D92),52
-Gare de Cormeilles-en-Parisis,51
-Gare de Marolles Centre Commercial,51
-Gare de Herblay,51
-Gare d'Esbly,49
-Pont de Levallois - Bécon Métro,49
-Gare de Chaville Rive Gauche,48
-Gare de Villiers Neauphle Pontchartrain,48
-Vigne Blanche,48
-Gare des Clairières de Verneuil,48
-Sablons,48
-Gare de Vanves - Malakoff,48
-Gare de Sèvres - Rive Gauche,48
-Gare de Montreuil,48
-Place Verte / Villennes-sur-Seine,48
-Gare de Moret - Veneux les Sablons,47
-Gare Routière de Mantes-la-Ville - Quai 21,47
-Maison des Associations / Compans,46
-Gare du Mont-Valérien,46
-Salvador Allendé / La Norville - Saint-Germain-lès-Arpajon,46
-Eglise / Trilport,46
-Gare du Parc des Expositions,45
-Roissypole - Aéroport CDG1 (B3),45
-Gare de Longueville,44
-Salvador Allende / La Norville - Saint-Germain-lès-Arpajon,44
-Sainte-Colombe Septveilles / Place du Général de Gaulle,44
-Pantin RER - Mairie,44
-Gare de Mormant,44
-Gare de Verneuil-l'Etang,44
-Gare Morêt / Veneux-les-Sablons,44
-République Gare Saint-Cyr,44
-République - La Poste,44
-Gare de Marly-Le-Roi - Parvis,44
-Calmette / Mantes Station,43
-Gare de Crépy-en-Valois,42
-Gare de Dammartin - Juilly - Saint-Mard,42
-Maisons-Alfort - Alfortville RER,41
-Gare de Créteil Pompadour,41
-Gare d'Ablon,41
-"Gare de Fontainebleau, Avon (Quai 7)",40
-Gare de Saint-Mammès,39
-Gare du Mée,38
-Cesson Gare,38
-Gare de Marolles-en-Hurepoix Centre Commercial,38
-Gare de Saint-Martin d'Étampes,38
-Mairie,37
-Gare de Chaumont-en-Vexin,37
-Gare de Gisors,37
-Gare du Blanc-Mesnil,37
-Verdun / Saint-Ouen-l'Aumône Quartier de l'Église,37
-Varsovie / Bondy,37
-Centre Ville / Chars,37
-Jean Jaurès - Vernouillet,37
-Gare de Lagny-Thorigny,36
-Gare de Champbenoist Poigny,36
-Choisy-le-Roi RER,36
-Gare de La Grande-Paroisse,35
-Aubergenville Elisabethville,35
-Gare de Héricy,35
-Gare de Vernouillet-Verneuil (2A),35
-Gare d'Ormoy-Villers,34
-Parc des Expositions RER,33
-Roissypole - Aéroport CDG1 (B1),33
-La Défense (Terminal Jules Verne),33
-Gare de Garches - Marnes La Coquette,32
-Gare d'Éragny - Neuville,32
-Gare de Bois le Roi,32
-Gare de Ponthierry-Pringy,32
-Gare de Ponthierry Pringy,31
-Gabrielle d'Estrées / Rue du Puits,31
-Gare de Cernay,30
-Mairie / Saint-Ouen-l'Aumône,30
-Gare de Montigny - Beauchamp,30
-Gare de Pierrelaye,30
-Gare d'Epinay Villetaneuse,30
-Gare de Franconville,30
-Gare Ponthierry-Pringy,30
-Gare de Val d'Europe,30
-Gare de Marles-en-Brie,28
-Gare de Pontoise,28
-Bobigny - Pablo Picasso,27
-Gare de La Ferté-sous-Jouarre (Quai B),26
-Gare Routière Sud,26
-Gare du Bras de Fer Evry Génopole,26
-Gare d'Evry-Courcouronnes Centre,26
-La Défense (Calder - Miro),25
-Gare de Marles,25
-Gare d'Asnières,24
-Gare de Garches - Marnes-La-Coquette,24
-Gare d'Ermont Eaubonne,23
-Gare de Liesse - Quai F,23
-Gare de Souppes-sur-Loing Parvis,22
-Rue de l'Aigle / Les Vallées,22
-Gare de Bagneaux-sur-Loing,22
-Gare de Ferrières - Fontenay,22
-Gare Bourron,22
-Gare de Nanteuil Saâcy,21
-Gare de La Ferté-sous-Jouarre,20
-Gare de Marly-le-Roi - Bèque,20
-Gare de Château-Thierry,20
-Paris Montparnasse,20
-Paris Est,20
-Gare de Choisy-le-Roi (av. Louis Luc),19
-Gare de Clamart,18
-Gare d'Evry Val de Seine,18
-Gare de Champ de Courses d'Enghien,16
-Gare de Nanteuil - Sâacy,16
-Gare d'Enghien-les-Bains,16
-Varsovie / Gare de Bondy RER,16
-Gare de Changis Saint-Jean,16
-Place de la Barre,16
-Deuil Montmagny,14
-Pôle Lafarge / Limay,14
-Gare de Groslay,14
-Gare de Sarcelles - Saint-Brice,14
-Gare de Courbevoie,13
-Gare de Vernouillet-Verneuil,13
-Gare de Suresnes - Mont Valérien,12
-Gare de Provins,11
-Gare de Fontainebleau Avon (Gare routière),11
-Gare de Cormeilles en Parisis,10
-Gare de Bois-le-Roi,9
-Gare de Persan - Beaumont,9
-Gare de Nangis,8
-Gare d'Issou - Porcheville,8
-Gare Souppes Parvis,7
-Nemours Saint-Pierre / Gare Carnot SNCF,7
-Gare de Saint-Ouen-l'Aumône - Liesse,7
-Gare de Plaisir Grignon,7
-Gare de Montargis,7
-Gare de Taverny,6
-Le Moulin,6
-Lavoir / Issou - Porcheville,6
-Mairie - Gare / L'Isle-Adam - Parmain,6
-Place de la Libération,6
-Gare de Boigneville,6
-Gare de Boutigny,6
-Gare de Mennecy (Place),6
-Gare de Ballancourt,6
-Mairie de Mériel / Mériel,6
-Gare de Bessancourt,6
-Malesherbes (Rue de la Gare),6
-Gare de Champagne-sur-Oise,6
-Gare de la Ferté-Alais,6
-Méry-sur-Oise / Camille Plaquet,6
-Gare de Frépillon,6
-Gare de Valmondois,6
-Gare de Maisse,6
-Gare de Maule,5
-Gare de Montigny-sur-Loing,5
-Gare de Beynes,5
-Maurice Cayen,5
-Éragny - Neuville Gare,5
-Gare de Nézel - Aulnay,5
-Mairie / Gargenville,4
-Gare de Houdan,4
-Montsoult Maffliers,4
-Gare de Dreux,4
-Gare d'Écouen Ézanville,4
-Boulevard Thiers - Gare de Thun le Paradis,4
-Viaduc / Maurecourt,4
-Carpe qui tête / Juziers,4
-Senet / Triel-sur-Seine,4
-Gare de Bouffémont Moisselles,4
-Cacao Barry / Meulan Hardricourt,4
-Gare de Domont,4
-Gare de Plaisir Grignon - quai 3,4
-Gare de Chanteloup-les-Vignes,4
-Mairie / Vaux-sur-Seine,4
-Gare de Montfort l'Amaury - Méré,4
-Gare de Garancières - La Queue,3
-Place de la Gare / Villiers - Neauphle - Pontchartrain,3
-Gare d'Achères Ville,3
-Gare de Nointel - Mours (Avenue de la Gare),3
-Gare d'Orgerus Béhoust,3
-Gare de Cergy-le-Haut,3
-Gare de Tacoignières Richebourg,3
-Gare de Cergy Saint-Christophe,3
-Gare de Presles-Courcelles,3
-Gare de Cergy Préfecture (I - O),3
-Gare de Jouy-en-Josas,2
-Gare Routière des Clayes,2
-Gare d'Igny,2
-Gare de Vauboyen,2
-Gare de Fontenay-le-Fleury,2
-Gare de Plaisir-Les Clayes,2
-Gare de Bièvres,2
-Gare de Viarmes,1
-Gare de Belloy Saint-Martin,1
-Gare de Luzarches,1
-Le Beau Jay / Villaines,1
+Les Coquetiers,1050903
+Les Eyzies-de-Tayac-Sireuil,21824
+Libercourt,981243
+Lille Europe,12454880
+L'Isle-sur-le-Doubs,92421
+Loos lez Lille,28504
+Louvres,2127635
+Ludres,15639
+Maizières-lès-Metz,254695
+Mareil-Marly,74243
+Marne-la-Vallée Chessy,5659847
+Mayet,35328
+Mézidon-Canon,327859
+Millau,80605
+Montrabé,47262
+Moreuil,183064
+Morvillars,0
+Mulhouse Dornach,218393
+Nançois - Tronville,1434
+Nantiat,19161
+Nérondes,22791
+Niort,1543207
+Nogent-sur-Vernisson,44440
+Nointel - Mours,397988
+Onville,11298
+Pomas,4264
+Pompadour,10996
+Pont-l'Évêque,113202
+Pont-Melvez,3649
+Pouxeux,5278
+Quillan,12199
+Quimperlé,351529
+Razac-sur-l'Isle,6424
+Recquignies,8064
+Remiremont,333505
+Rochy-Condé,2779
+Sainte-Geneviève-des-Bois,4054279
+Saint-Germain-en-Laye Bel-Air - Fourqueux,0
+Saint-Laurent-de-la-Prée - Fouras,31888
+Saint-Léon-sur-l'Isle,16999
+Saint-Ouen-l'Aumône,1828723
+Saint-Sébastien Pas Enchantés,25589
+Sallanches - Combloux - Megève,338233
+Salses-le-Château,12810
+Sauveterre-la-Lémance,882
+Schwindratzheim,67383
+Serdinya,117
+Servas - Lent,72225
+Sospel,46369
+Steinbourg,78504
+Thenissey,7543
+Valdahon,198603
+Verneuil-l'Étang,621339
+Vierzy,941
+Virville - Manneville,5426
+Wittring,15023
+Boisleux-au-Mont,1478
+Boissise-le-Roi,130124
+Boulainvilliers,3728741
+Boulogne Tintelleries,383316
+Bourgoin-Jallieu,1672808
+Boves,16198
+Brignoud,263514
+Brionne,8258
+Bully - Grenay,255861
+Cantin,44067
+Cassel,100561
+Ceintrey,4802
+Cergy le Haut,6647546
+Cessieu,29255
+Cesson-Sévigné,161678
+Chalon-sur-Saône,1765939
+Chamarande,220105
+Chambéry - Challes-les-Eaux,4728250
+Chantilly - Gouvieux,2690574
+Chaponval,53160
+Chasseneuil-sur-Bonnieure,31627
+Châteauroux,981109
+Châtelaudren - Plouagat,8646
+Chocques,6723
+Cluses,519960
+Colmar,4029491
+Commentry,170189
+Contrexéville,43759
+Corcy,529
+Couliboeuf,880
+Croix du Prince,3665
+Dardilly Les Mouilles,11502
+Dégagnac,352
+Die,52579
+Dives-sur-Mer Port Guillaume,2978
+Dol-de-Bretagne,394141
+Dourdan,866000
+Elne,73536
+Essonnes Robinson,360066
+Gaillon - Aubevoye,607880
+Gauriaguet,24319
+Gignac - Cressensac,1534
+Glos - Montfort,1769
+Guimiliau,5911
+Guingamp,739720
+Hangest-sur-Somme,42167
+Heilles - Mouchy,3568
+Heilly,4917
+Ingersheim - Cité Scolaire,31209
+Agay,19121
+Alençon,543251
+Anché - Voulon,13583
+Ancy-sur-Moselle,53552
+Annecy,2794841
+Baraqueville Carcenac Peyralès,5699
+Baroncourt,12179
+Bayonne,942793
+Beaumont-le-Roger,12389
+Belleville sur Sâone,884345
+Billy-Montigny,266380
+Estressin,89537
+Étaples - Le Touquet,419092
+Étival-Clairefontaine,57310
+Évron,226459
+Farébersviller,3275
+Felletin,5673
+Fontaines - Mercurey,35110
+Fouday,14159
+La Bernerie-en-Retz,8984
+La Courneuve - Aubervilliers,13002415
+La Croix de Méan,3800
+La Faloise,9207
+La Marche,505
+La Plaine Stade de France - Saint-Denis - Aubervilliers,14298405
+La Tour-de-Salvagny,117579
+Labenne,27985
+Landrecies,18448
+Laroquebrou,5164
+Laveline-devant-Bruyères,10706
+Le Bourget,12609210
+Le Buet,1377
+Le Poirier Université,146596
+Les Pélerins,3717
+Leucate La Franqui,61925
+Lexos,5148
+Libourne,1649989
+Limoges Montjovis,18741
+Longuyon,73542
+Louverné,1609
+Lunel,966603
+Lussac-les-Châteaux,24970
+Macau,36058
+Manosque - Gréoux-les-Bains,131216
+Marignac - Saint-Béat,4007
+Marigny,9236
+Marly-le-Roi,2262911
+Mennetou-sur-Cher,2167
+Mérens-les-Vals,2236
+Méroux,0
+Mertzwiller,74110
+Metz Nord,17291
+Meung-sur-Loire,351263
+Milhaud,2195
+Monsempron-Libos,45076
+Monte-Carlo Country Club,11956
+Montferrand - Thoraise,2296
+Montigny-en-Ostrevent,236765
+Mont-Louis - La Cabanasse,92439
+Montluçon Rimard,8532
+Montreux-Vieux,67143
+Morcenx,183129
+Moulin Galant,849126
+Nerpuy,4050
+Paris Bercy Bourgogne - Pays d'Auvergne,3968276
+Perrignier,57082
+Picon Busserine,10906
+Poix-Terron,62413
+Pont-de-Buis,10252
+Pont-Remy,17444
+Prin-Deyrançon,7254
+Riom - Châtel-Guyon,1021017
+Rivarennes,17120
+Romorantin-Lanthenay,114963
+Saint-Fons,59334
+Saint-Gaudens,344047
+Saint-Loubès,54107
+Saint-Louis La Chaussée,52769
+Saint-Michel-sur-Meurthe,2591
+Saint-Quentin,1449102
+Saint-Vincent-de-Tyrosse,175165
+Scherwiller,6655
+Sessenheim,88449
+Sevran Beaudottes,8781293
+Sommery,3891
+Survilliers - Fosses,2050303
+Thiviers,115606
+Tonnay-Charente,13000
+Tournemire - Roquefort,548
+Triel-sur-Seine,585508
+Uckange,237858
+Vesoul,453328
+Villefranche-sur-Mer,509779
+Walbach,6899
+Abancourt,39720
+Ambazac,34127
+Anizy - Pinon,87381
+Anor,22276
+Anse Halte,462190
+Arras,5182086
+Aubazines - Saint-Hilaire,8467
+Aubie - Saint-Antoine,16770
+Avenay,24502
+Avenue Henri Martin,906404
+Azay-sur-Cher,12858
+Bagneaux-sur-Loing,439600
+Barentin,350326
+Bar-sur-Aube,83007
+Basse-Ham,1408
+Belfort - Montbéliard TGV,952465
+Bellegarde-sur-Valserine,1669418
+Bertrichamps,5641
+Bollwiller,323479
+Bonson,64674
+Bouchain,32641
+Breitenbach,31894
+Callac,22912
+Cannes,4402663
+Carhaix-Plouguer,65011
+Ceyzériat,4297
+Chagny,464343
+Charbonnières-les-Bains,283231
+Cloyes-sur-le-Loir,14041
+Cognac,154573
+Collonges-lès-Premières,27526
+Compiègne,2895161
+Conflans Fin d'Oise,5483634
+Corbeil-Essonnes,7600151
+Corbigny,4394
+Couilly - Saint-Germain - Quincy,103643
+Delle,0
+Digoin,21829
+Drancy,7883390
+Durtol - Nohanent,502
+Épinay-sur-Seine T11,0
+Esquelbecq,106747
+Estrées-Saint-Denis,46836
+Étainhus - Saint-Romain,62116
+Étréchy,775908
+Farbus,2630
+Feurs,226786
+Foucart - Alvimare,11906
+Fougeré,3164
+Frontignan,401340
+Génelard,7554
+Gimont Cahuzac,57265
+Givet,102220
+Grand Bourg,450127
+Grigny Centre,6395274
+Ham,166096
+Hesdin,62376
+Invalides,12310511
+Janzé,367720
+Jonchery-sur-Vesle,103105
+La Bastide - Saint-Laurent-les-Bains,35358
+La Bourboule,10913
+La Défense,28392626
+La Hisse,1908
+La Joux,322
+La Madeleine,11508
+La Miouze - Rochefort,744
+La Redonne Ensuès,47873
+La Taye,13670
+Lagny - Thorigny,3561964
+Lamagistère,20983
+Lancerf,339
+Le Plessis-Belleville,612867
+Lépin-le-Lac - La Bauche,60382
+Les Abrets - Fitilieu,5059
+Les Aubrais,2118157
+Liverdun,18548
+Lucé,25563
+Magnette,2356
+Marcheprime,326040
+Maroeuil,22069
+Marseille Blancarde,399587
+Meurchin,66669
+Mont de Terre,2826
+Montreuil,2248554
+Montville,186933
+Mouy - Bury,214117
+Muizon,83049
+Nœux-les-Mines,109714
+Nogent-sur-Seine,242112
+Nort-sur-Erdre,332289
+Notre-Dame-d'Oé,3594
+Paris Gare du Nord,266169117
+Paulhaguet,2114
+Périgueux,1049615
+Plaisir - Les Clayes,1203531
+Port-de-Piles,36072
+Porté-Puymorens,2502
+Précy-sur-Oise,78127
+Pringy,23469
+Puybrun,1505
+Quimper,1147732
+Rang-du-Fliers - Verton - Berck,321071
+Rombas - Clouange,71512
+Rouen Rive Droite,7297216
+Royat - Chamalières,4031
+Saint-André-le-Gaz,143194
+Saint-Aunès,2971
+Saint-Étienne Carnot,143493
+Saint-Germain-du-Puy,9138
+Saint-Laurent-du-Var,727159
+Saint-Laurent-en-Grandvaux,16064
+Saint-Michel-sur-Orge,3252456
+Saint-Pierre-de-Chignac,28
+Salles-Courbatiès,1680
+Sées,92300
+Septèmes-les-Vallons,34406
+Sucé-sur-Erdre,236154
+Templeuve,705554
+Terrasson-Lavilledieu,26472
+Tracy - Sancerre,10927
+Trélazé,0
+Val d'Argenteuil,5693475
+Valence d'Agen,70260
+Valleiry,24507
+Vayrac,400
+Verneuil-sur-Vienne,84
+Viry-Châtillon,1809467
+Viry-Noureuil,1064
+Voutré,6076
+Wimille - Wimereux,52573
+Yffiniac,36880
+Metzeral,66614
+Mignaloux - Nouaillé,4927
+Mohon,17313
+Montendre,35834
+Morannes,45928
+Nanterre Université,5665620
+Neau,3924
+Neuilly Porte Maillot RER E,0
+Niederbronn-les-Bains,161539
+Nieppe,80779
+Novéant-sur-Moselle,152450
+Oloron-Sainte-Marie,93882
+Pamproux,7432
+Parempuyre,19234
+Parent - Coudes - Champeix,62453
+Pérenchies,103683
+Pont Cardinet,3511372
+Pont-du-Casse,237
+Ponthierry - Pringy,511417
+Pornic,50235
+Port-Vendres,26408
+Pougny - Chancy,2128
+Roanne,1207929
+Roeschwoog,56596
+Romilly-la-Puthenaye,11769
+Rosheim,238821
+Saales,31968
+Saint-Aubin - Saint-Luperce,17792
+Saint-Blaise-la-Roche Poutay,44420
+Saint-Césaire,10413
+Sainte-Anne,6824
+Saint-Féliu-d'Avall,630
+Saint-Gilles-Croix-de-Vie,61724
+Saint-Laurent-d'Aigouze,607
+Saint-Omer,1114693
+Saint-Paul-de-Varax,74491
+Saint-Priest,127967
+Saint-Rome-de-Cernon,2808
+Saint-Victurnien,4026
+Sartrouville,11523782
+Saumur,882373
+Savigny-le-Temple - Nandy,4167641
+Savigny-sur-Orge,7477288
+Sennecey-le-Grand,28731
+Serqueux,82764
+Souppes - Château-Landon,643835
+Taconnaz,2772
+Thann,212664
+Thuès Carença,2538
+Tieffenbach - Struth,54594
+Ur - Les Escaldes,51
+Valençay,19380
+Vaucelles,607360
+Verdun,171292
+Verzeille,517
+Vieux-Thann Zone Industrielle,25872
+Villefranche-sur-Saône,2366582
+Villeperdue,38631
+Villiers-le-Bel - Gonesse - Arnouville,12047909
+Vincey,26350
+Vions - Chanaz,8829
+Viroflay Rive Gauche,4389157
+Wilwisheim,34845
+Achères Ville,3389509
+Aiguebelette-le-Lac,4071
+Allenc,123
+Antibes,2317469
+Arengosse,4315
+Arleux,51057
+Armentières,1014340
+Banassac - La Canourgue,4541
+Besançon Mouillère,96710
+Beuvrages,3170
+Biganos Facture,877757
+Brassac-les-Mines - Sainte-Florine,114501
+Cattenières,13
+Chaville - Vélizy,1963899
+Chépy - Valines,7049
+Chevilly,39457
+Coignières,565792
+Colomiers,388807
+Colroy - Lubine,247
+Courcy - Brimont,21508
+Crépy - Couvron,4094
+Diemeringen,104021
+Dingé,11021
+Drusenheim,114014
+Épernay,804083
+Frasne,208036
+Gannat,92353
+Gorges,29896
+Grandvillars,0
+Hasenrain,378
+Haussmann Saint-Lazare,46771387
+Haybes,35602
+Hettange-Grande,655236
+Hochfelden,262622
+Hoelschloch,20874
+Hoffen,6123
+Igney,11153
+Is-sur-Tille,173034
+La Chaumusse - Fort-du-Plasne,3331
+La Couronne,0
+La Forest-Landerneau,62521
+La Guierche,30243
+Laguépie,4188
+Langeais,239394
+Laragne-Montéglin,24927
+Larche,280
+Le Bosquet,50071
+Le Bousquet-d'Orb,1279
+Le Bugue,12367
+Leforest,278649
+Les Lacs,13065
+Les Quatre Roues,2303
+Les Sables-d'Olonne,462320
+Lestelle-de-Saint-Martory,1710
+Lille Porte de Douai,19537
+Longuerue - Vieux-Manoir,13770
+Loreux,4652
+Lunery,783
+Lycée Henri Sellier,1288152
+Lyon Jean Macé,738648
+Massy - Palaiseau,4508499
+Mommenheim,255341
+Montbrison,160660
+Montoir-de-Bretagne,11588
+Monts,158459
+Moulis - Listrac,17014
+Mourmelon-le-Petit,76858
+Neuville Université,2580329
+Parc des Expositions,2582285
+Péreire - Levallois,5021220
+Phalempin,354358
+Pibrac,154145
+Pihen-lès-Guînes,2366
+Plerguer,2974
+Pleyber-Christ,1978
+Pontorson - Mont-Saint-Michel,24136
+Port-Sainte-Marie,49159
+Pouzauges,596
+Pulligny - Autrey,907
+Rilly-la-Montagne,69591
+Rouessé-Vassé,2716
+Rue,140708
+Saint-Amour,40849
+Saint-Germain-des-Fossés,157771
+Saint-Hilaire - Brizambourg,378
+Saint-Léonard,11573
+Saint-Marcel en Dombes,68233
+Saint-Paterne-Racan,15542
+Saint-Pierre-du-Vauvray,1845
+Saléchan - Siradan,449
+Saverne,1512530
+Senozan,3983
+Sète,1311831
+Sillery,1471
+Surdon,55804
+Taverny,1535157
+Tonnerre,137717
+Trégonneau - Squiffiec,2018
+Vandières,7460
+Vauboyen,212014
+Vauzelles,1921
+Vendôme - Villiers-sur-Loir TGV,533198
+Vertaizon,165368
+Veuves - Monteaux,8345
+Veynes Dévoluy,92178
+Vic - Mireval,15990
+Vigneux-sur-Seine,6569971
+Villaines-sous-Bois,72448
+Villefort,9035
+Villeneuve-Saint-Georges,18012745
+Villiers-en-Lieu,1053
+Wissembourg,242686
+Woincourt,14320
+Yvetot,1168746
+Albertville,411838
+Angerville,153525
+Ballancourt-sur-Essonne,525543
+Avenue Foch,1146187
+Bonneville,245051
+Ay,64703
+Bougival,811830
+Beaugency,445464
+Bénesse-Maremne,7184
+Ceilhes - Roqueredonde,6476
+Chemin d'Antony,367722
+Bram,60963
+Choisy-le-Roi,14267343
+Bressuire,28442
+Clamart,2936829
+Briare,50561
+Cormery,121990
+Creil,5964123
+Chamelet,11419
+Dambach-la-Ville,36828
+Couiza - Montazels,577
+Dormans,112969
+Crépy-en-Valois,1963679
+Croix Sainte,3970
+Dachstein,69998
+Écouché,919
+Estavar,82
+Étigny - Véron,7684
+Esches,32991
+Farschviller,21087
+Faubourg d'Orléans,153569
+Gevrey-Chambertin,95685
+Gisors,1189008
+Flers,121625
+Fontenay-le-Fleury,1894635
+La Barasse,4047
+La Rochelle,2388270
+Francheville,58285
+Geispolsheim,87532
+Lannemezan,105410
+Meximieux - Pérouges,849722
+Montereau,2782996
+Montfort-l'Amaury - Méré,645654
+Montfort-le-Gesnois,52305
+Montréjeau - Gourdan-Polignan,221161
+Nangis,979933
+Nanteuil - Saâcy,727008
+Noisy-le-Roi,0
+Ors,231
+Pauillac,59029
+Périgueux Saint-Georges,1348
+Petit Vaux,371331
+Pignans,18054
+Port Boulet,150573
+Praye sous Vaudémont,2548
+Prissé-la-Charrière,5688
+Réding,33952
+Retiers,89786
+Rognac,300530
+Roissy-en-Brie,3272883
+Rougemont Chanteloup,1870285
+Roumazières-Loubert,8146
+Rumilly,686768
+Saint-Antoine-du-Rocher,21199
+Saint-Bonnet-de-Rochefort,5012
+Saint-Denis-des-Murs,2601
+Sainte-Marthe en Provence,57591
+Saint-Flour - Chaudes-Aigues,31195
+Saint-Gildas-des-Bois,43785
+Saint-Julien - Clénay,29962
+Saint-Martin-du-Vivier,5394
+Saint-Rambert-en-Bugey,13167
+Saint-Sulpice - Izon,46826
+Saint-Victor-l'Abbaye,14370
+Sermizelles - Vézelay,9030
+Sevran - Livry,5932168
+Steenbecque,597
+Strasbourg,21450461
+Tarare,634779
+Tessonnières,4302
+Thaon,337419
+Trouville - Deauville,953191
+Vaas,8153
+Varades - Saint-Florent le Vieil,89040
+Albias,10586
+Appilly,5493
+Aspres-sur-Buëch,10131
+Bédarrides,22469
+Bords,9671
+Bailleul,975126
+Brunémont,4370
+Caudéran Mérignac,55445
+Bergues,223800
+Chalais,17180
+Boën-sur-Lignon,31040
+Chevrières,29656
+Brazey-en-Plaine,43147
+Chorges,32345
+Brétigny-sur-Orge,6360502
+Conlie,63827
+Cernay (Haut-Rhin),524242
+Coudekerque-Branche,7642
+Chabenet,99
+Crest,56260
+Chartres,3500835
+Chartrettes,46822
+Chelles - Gournay,10591778
+Corgoloin,13779
+Couëron,32373
+Couffoulens - Leuc,709
+Deville,28099
+Dugny - La Courneuve T11,0
+Dunkerque,1948766
+Eu,37137
+Fontenoy-sur-Moselle,3364
+Gazinet Cestas,377864
+Fenouillet - Saint-Alban,1094
+Gilley,21001
+Figeac,204296
+Gresswiller,177838
+Ille-sur-Têt,2307
+Fontpédrouse,3614
+La Ferté-sous-Jouarre,1994958
+Fouquereuil,2236
+La Verrière,5270556
+L'Aigle,160450
+Goncelin,348637
+Gonfaron,18252
+Herbitzheim,56514
+Herblay,3221262
+Hundling,37398
+Jarville-la-Malgrange,25777
+La Baule-Escoublac,502380
+La Bohalle,23516
+Landébia,5031
+Lantenay,14812
+Le Croisic,97105
+Lépanges,5395
+Les Boullereaux Champigny,2717615
+Les Échets,142775
+L'Étang-la-Ville,487170
+Ligugé,5478
+Lillers,338450
+Lisle-sur-Tarn,75961
+Lison,284832
+Longueil-Annel,18279
+Luçon,66527
+Luttenbach-près-Munster,7398
+Lyon Part Dieu,43215664
+Lyon Saint-Paul,1482615
+Machilly,17134
+Mâcon Loché TGV,533700
+Mailly-la-Ville,2584
+Malansac,26583
+Malling,42
+Marmagne,6778
+Maromme,108387
+Le Molay-Littry,23771
+Lentilly Charpenay,194189
+Les Quatre-Routes-du-Lot,2784
+L'Escarène,21104
+Lezoux,85063
+L'Hôpital-du-Grosbois,17095
+Liancourt - Rantigny,300934
+Lieusaint - Moissy,5757090
+Lille CHR,271035
+Lisière Pereire,0
+Lizy-sur-Ourcq,329876
+Lothiers,955
+Luc-la-Primaube,5019
+Mantes Station,921561
+Marienthal,70414
+Marseille-en-Beauvaisis,34494
+Mauzens-et-Miremont,804
+Merrey,251
+Messein,14539
+Meuse TGV,253133
+Milly-sur-Thérain,8988
+Moirans La Galifette,137287
+Montbéliard,661564
+Moret - Veneux-les-Sablons,1669911
+Morières-lès-Avignon,31540
+Morteau,197085
+Mothern,4910
+Motteville,94628
+Neuilly - Porte Maillot,5844164
+Nice Riquier,2260849
+Nyer,119
+Osséja,615
+Ossès - Saint-Martin-d'Arrossa,1303
+Parsac - Gouzon,231
+Peillon Sainte-Thècle,6977
+Pernes - Camblain,21222
+Pierre-Bénite,31180
+Podensac,69241
+Pons,26179
+Pont d'Ardres,2989
+Pont-d'Ain,24354
+Pont-de-Veyle,47317
+Pontgouin,17423
+Porta,1
+Saint-Agne,1422512
+Saint-Astier,197403
+Saint-Geniès-de-Malgoirès,66781
+Saint-Hilaire-sur-Helpe,355
+Saint-Jean-de-Verges,2413
+Saint-Patrice,8861
+Sérézin-du-Rhône,231956
+Sermaise,116851
+Seugy,55410
+Steenwerck,49252
+Tagolsheim,3377
+Teillé,4905
+Toulouse Matabiau,15400484
+Trois Chênes,16508
+Val de Fontenay,17396627
+Vermenton,4579
+Villefranche-du-Périgord,3683
+Villefranche-sur-Cher,25589
+Villeneuve-le-Roi,1629780
+Voreppe,339514
+Vorey,34581
+Willer-sur-Thur,38789
+Wisches,112884
+Yutz,1701
+Martres-Tolosane,24089
+Ailly-sur-Somme,162534
+Amboise,647856
+Aubigné-Racan,18342
+Avignon TGV,4392702
+Aytré Plage,13118
+Baccarat,145136
+Beaurainville,26699
+Bergerac,361849
+Beynes,169429
+Bort-les-Orgues,13778
+Bourg-Bruche,8569
+Brebières,79692
+Brion - Montréal-la-Cluse,44243
+Buire-sur-l'Ancre,2244
+Bussac-Forêt,2949
+Calais - Fréthun,873346
+Carnoules,92675
+Cazères,212450
+Cerbère,58653
+Cergy Saint-Christophe,6453027
+Cerizay,474
+Chanteloup-les-Vignes,838046
+Chaulnes,96724
+Chaville Rive Droite,1907117
+Combourg,334446
+Courcelles-le-Comte,1126
+Coursan,2427
+Courville-sur-Eure,384193
+Cramoisy,2273
+Damblain,579
+Donjeux,5536
+Donzère,20729
+Dreux,2236055
+Ebersheim,15433
+Étriché - Châteauneuf,57751
+Ferrières - Fontenay,40794
+Fismes,249464
+Fons - Saint-Mamert,12214
+Formerie,6138
+Fréteval - Morée,3792
+Gallargues-le-Montueux,5207
+Galuzot,2607
+Givors,1022142
+Gretz-Armainvilliers,943338
+Guichen - Bourg-des-Comptes,158923
+Habsheim,281835
+Hagondange,1442705
+Hendaye,458763
+Ingrandes-Le Fresne-sur-Loire,69883
+Jeumont,75639
+La Ciotat - Ceyreste,487786
+La Pauline Hyères,97928
+Labarthe-Inard,962
+Lacapelle-Viescamp,32
+Lacourtensourt,32813
+Landerneau,654671
+Laon,963358
+Le Fauga,57731
+Le Pénity,2809
+Le Quesnoy,508509
+Les Longevilles-Rochejean,665
+Longpont,177
+Luzy,24750
+Marcelcave,40878
+Margut - Fromy,568
+Marquillies,20913
+Marseille Saint-Charles,19552792
+Mende,27755
+Milhac-d'Auberoche,209
+Monnerville,21882
+Montdidier,209246
+Montescourt-Lizerolles,17477
+Montmoreau,8848
+Morre,11412
+Moulins sur Allier,867988
+Moûtiers - Salins - Brides-les-Bains,499937
+Muhlbach-sur-Munster,31602
+Najac,7567
+Neuves-Maisons,23481
+Noirétable,6966
+Olonne-sur-Mer,3266
+Paris Gare de Lyon,138936295
+Paris Saint-Lazare,142887636
+Parthenay,43508
+Peltre,33283
+Pezou,2410
+Plestan,6030
+Plounérin,620
+Poliénas,23765
+Pommevic,563
+Pont-du-Château,50059
+Port-Saint-Père - Saint-Mars,13907
+Raon-l'Étape,118162
+Réaumont - Saint-Cassien,129615
+Ribécourt-Dreslincourt,127973
+Rieux - Angicourt,191072
+Romanèche-Thorins,37227
+Saint-Clément - Laronxe,33290
+Sainte-Bazeille,3612
+Saint-Hilaire-de-Chaléons,8326
+Saint-Hilaire-de-Riez,18369
+Saint-Laurent - Gainneville,40212
+Saint-Martin-Bellevue,447
+Saint-Martin-du-Mont,3697
+Saint-Omer-en-Chaussée,5496
+Saint-Sébastien Frêne Rond,15863
+Santeuil - Le Perchay,39355
+Saubusse,3875
+Seurre,63082
+Tende,24345
+Thonon-les-Bains,566317
+Urçay - La Perche,5743
+Villefranque,280
+Villiers Montbarbin,51920
+Walbourg,39264
+Wallers,25866
+Wavrin,108641
+Xeuilley,4643
+Ygos-Saint-Saturnin,22433
+Agonac,1127
+Aigues-Mortes,3917
+Amplepuis,361664
+Ancenis,1076664
+Arc-et-Senans,43531
+Artenay,61368
+Bainville-sur-Madon,3102
+Bar-le-Duc,518672
+Béard,2292
+Belvès,10094
+Bidarray Pont Noblia,957
+Bléré - La Croix,160351
+Boulogne-sur-Mer,1151770
+Bourges,1196322
+Bretoncelles,26475
+Breuillet - Bruyères-le-Châtel,513952
+Broons,21995
+Brumath,492583
+Castres,245844
+Cenon,435511
+Champagnole Paul-Émile Victor,6323
+Chanac,743
+Changis - Saint-Jean,318992
+Chasseradès,517
+Châtelaillon-Plage,81090
+Châtel-Censoir,3652
+Châtillon d'Azergues,23326
+Ciry-le-Noble,1470
+Colmar Mésanges,2769
+Corcieux Vanémont,5660
+Courcay - Tauxigny,15474
+Crissé,1355
+Dijon,8323892
+Échirolles,506953
+Fontan - Saorge,4650
+Freistroff,2334
+Fronville,661
+Jœuf,35302
+Jouy-en-Josas,829490
+La Possonnière,93634
+La Wantzenau,49467
+Labruguière,8753
+Lalande Église,411
+Landas,45176
+Landry,34715
+Lauterbourg,23136
+Lavilletertre,20267
+Le Buisson-de-Cadouin,52212
+Le Grand-Lemps,90125
+Le Méridien La Ferrière,155012
+Le Péage-de-Roussillon,990606
+Le Vert de Maisons,3318507
+Les Bardys,5023
+Les Cabannes,6548
+Les Moutiers-en-Retz,7070
+Les Rosiers-sur-Loire,52118
+Les Sables Blancs,207
+L'Estaque,64348
+Lezennes,1311
+Lingolsheim,78967
+Loison-sous-Lens,15488
+Luchon,42046
+Lumes,20192
+Lusignan,44928
+Lutterbach,65370
+Marbache,16503
+Marignier,124677
+Mériel,341878
+Moirans,939962
+Montastruc-la-Conseillère,135363
+Montélimar,1188760
+Montgeroult - Courcelles,31502
+Montry - Condé,64462
+Moyeuvre-Grande,28049
+Musée d'Orsay,5514887
+Mussidan,192306
+Nemours - Saint-Pierre,1561329
+Pargny-sur-Saulx,0
+Pierrefitte - Stains T11,0
+Pontcharra - Saint-Forgeux,18812
+Pontgibaud,292
+Portets,80757
+Rai - Aube,34
+Remise à Jorelle,666150
+Rosa Parks,0
+Rothau,190150
+Ruelle-sur-Touvre,6692
+Saint-Aignan - Noyers,83040
+Saint-Amand-Montrond - Orval,59638
+Saint-Aubin-sur-Scie,16024
+Saint-Denis-lès-Martel,18147
+Saint-Georges-de-Reneins,65431
+Saint-Jodard,14579
+Saint-Jory,198013
+Saint-Julien-du-Sault,25646
+Saint-Leu-d'Esserent,129788
+Saint-Mammès,327578
+Saint-Mariens - Saint-Yzan,144821
+Saint-Martory,2770
+Saint-Médard-sur-Ille,46537
+Saint-Saturnin-lès-Avignon,19959
+Saint-Vincent le Château,11129
+Salbris,244166
+Sallaumines,17301
+Sarreinsming,2848
+Sarre-Union,163180
+Saverdun,195790
+Seclin,323424
+Selles-Saint-Denis,16863
+Sierck-les-Bains,3998
+Thann Saint-Jacques,199735
+Thenon,6226
+Théoule-sur-Mer,18791
+Thouaré-sur-Loire,28114
+Torfou-Sèvremoine,7652
+Toulon Sainte-Musse,0
+Vallon-en-Sully,35921
+Varangéville - Saint-Nicolas,317417
+Villepreux - Les Clayes,2111452
+Villers-Bretonneux,179064
+Vinay,153885
+Virieu-le-Grand - Belley,63403
+Viroflay Rive Droite,1427232
+Voellerdingen,0
+Vraincourt - Viéville,7554
+Wacquemoulin,7124
+Woippy,89236
+Zetting,16874
+Zillisheim,33298
+Aigrefeuille le Thou,0
+Alleyras,510
+Ambronay - Priay,7463
+Autun,74269
+Auxonne,337148
+Bauvin - Provin,173097
+Belfort,1449299
+Bellac,32527
+Blesme - Haussignémont,110
+Bois-Colombes,5307858
+Boucau,7913
+Brest,2066652
+Cambrai,835261
+Champagne-sur-Seine,457828
+Champagney,43545
+Champbenoist - Poigny,196027
+Champs - Saint-Bris,7201
+Chantenay,26504
+Chaponost,59240
+Charleville-Mézières,1545897
+Chézy-sur-Marne,97565
+Chouzy-sur-Cisse,13082
+Clichy - Levallois,8018296
+Conflans-Sainte-Honorine,4442590
+Crécy-la-Chapelle,172569
+Dannes - Camiers,13095
+Éguzon-Chantôme,5382
+Émerainville - Pontault-Combault,4864507
+Épinay - Villetaneuse,11527615
+Étang-sur-Arroux,81646
+Évry-Courcouronnes,10369452
+Folligny,15101
+Fresnoy-le-Grand,17913
+Fretin,87880
+Gallieni Cancéropôle,54091
+Graffenstaden,35392
+Grenoble,10872829
+Gunsbach - Griesbach,20815
+Harfleur,6840
+Hargicourt - Pierrepont,16591
+Haute Picardie TGV,461701
+Igney - Avricourt,21727
+Illfurth,52073
+Jassonneix,17
+Jaux,13886
+Joncherey,0
+Kalhausen,13738
+Kerhostin,1551
+La Barre Ormesson,2978869
+La Basse Indre - Saint-Herblain,25242
+La Couronne Carro,34769
+La Fresnais,14727
+La Grand-Combe,19051
+La Haie-Fouassière,89051
+La Levade,349
+La Souterraine,242616
+La Villette Saint-Prest,105602
+Le Breuil-sur-Couze,20173
+Le Chambon-Feugerolles,33520
+Le Coteau,111711
+Les Ormes,3146
+Logelbach,36040
+Longages - Noé,103280
+Longpré-les-Corps-Saints,184290
+Louvroil,4706
+Ludon-Médoc,26090
+Machecoul,48422
+Mandelieu-la-Napoule,133909
+Marle sur Serre,56228
+Massiac - Blesle,36218
+Maurs,12099
+Mehun-sur-Yèvre,62482
+Meudon Val Fleury,2982684
+Meymac,21825
+Miniac-Morvan,1223
+Modane,231669
+Monistrol-d'Allier,470
+Montaigut-le-Blanc,1376
+Montargis,1985014
+Morbier,2632
+Morgny-la-Pommeraye,33072
+Morhange,92337
+Naucelle,16082
+Négrondes,2202
+Nice Pont Michel,17235
+Nouvion-sur-Meuse,60999
+Nuits-Saint-Georges,317028
+Origny-en-Thiérache,14695
+Pagny-sur-Moselle,367370
+Pau,1007888
+Penne-d'Agenais,19069
+Pérols-sur-Vézère,221
+Poix-de-Picardie,99111
+Pontoise,7392889
+Pouru-Saint-Rémy,2220
+Rambouillet,5551959
+Ranchot,64787
+Ranguin,62154
+Rémelfing,9714
+Revin,288581
+Saincaize-Meauce,2798
+Saint-Amarin,62487
+Saint-Dié-des-Vosges,471688
+Sainte-Marguerite,0
+Saint-Erme-Outre-et-Ramecourt,80767
+Saint-Étienne Châteaucreux,3993621
+Saint-Germain-au-Mont-d'Or,356255
+Saint-Julien-en-Genevois,205150
+Saint-Sulpice-Laurière,48585
+Saujon,63819
+Savonnières,3017
+Schopperten,22452
+Soultz-sous-Forêts,226448
+Sous le Bois,715
+Thourotte,58107
+Tincques,17454
+Trentels Ladignac,0
+Varilhes,50304
+Vauxaillon,6385
+Vélines,53795
+Vénissieux,237815
+Verneuil-sur-Avre,154871
+Vias,5816
+Vignols - Saint-Solve,365
+Villars-les-Dombes,586823
+Villefranche - Vernet-les-Bains,187267
+Villiers - Neauphle - Pontchartrain,790827
+Vireux-Molhain,61673
+Viviez - Decazeville,18483
+Zornhoff Monswiller,0
+Aéroport Charles de Gaulle 1,6226179
+Aguilcourt - Variscourt,9821
+Aigueperse,75873
+Aimargues,86
+Arcachon,958525
+Arches,58746
+Aubagne,996037
+Aulnat Aéroport,14703
+Auxerre Saint-Gervais,523567
+Azay-le-Rideau,70977
+Babinière,96983
+Bagnols-sur-Cèze,0
+Bailleau-le-Pin,77159
+Beaune,1068638
+Bedous,525
+Bellevue,1360814
+Bouaye,17241
+Brive-la-Gaillarde,1113072
+Bugeat,7142
+Busseau sur Creuse,1417
+Cagnes-sur-Mer,1228108
+Carnoles,571866
+Châbons,47815
+Champ de Mars Tour Eiffel,11088743
+Champtocé-sur-Loire,28233
+Châtellerault,657243
+Cheilly-lès-Maranges,4566
+Chenevières,2659
+Chevaigné,31216
+Corbie,455010
+Coucy-lès-Eppes,7102
+Coulommiers,997635
+Crépieux la Pape,7511
+Dannemarie,90221
+Dommartin - Lissieu,10901
+Dordives,545489
+Douai,3636078
+Dourges,256532
+Dreuil-lès-Amiens,13322
+École-Valentin,7012
+Einvaux,8766
+Entzheim Aéroport,433791
+Esvres sur Indre,21833
+Évreux Normandie,1424346
+Fécamp,119024
+Fellering,27050
+Gagny,5145520
+Genlis,292316
+Gièvres,53581
+Guérard - La Celle-sur-Morin,71847
+Hayange,28498
+Héricy,57934
+Koenigsmacker,1585
+Kuntzig,1865
+La Brohinière,17421
+La Chapelle Aulnay,12746
+Lachaud Curmilhac,879
+Laqueuille,7770
+Lardenne,17025
+L'Argentière Les Écrins,53159
+Le Cateau-Cambrésis,26810
+Le Mans Hôpital-Université,0
+Le Merlerault,573
+Les Pavillons-sous-Bois,1580346
+Les Trillers,2143
+Les Versannes,1688
+Lesparre-Médoc,70651
+L'Herbergement - Les Brouzils,73687
+Limoges Bénédictins,2139413
+Luc,113
+Lyon Vaise,712512
+Agde,828146
+Albi,516090
+Allassac,16854
+Angoulême,2020819
+Arenc Euroméditerranée,20319
+Argenton-sur-Creuse,170559
+Arnage,19029
+Barsac,23455
+Bassens,16097
+Baume-les-Dames,219640
+Bayeux,585052
+Béning-lès-Saint-Avold,127840
+Biffontaine,3041
+Bischwiller,700033
+Bolbec - Nointot,9072
+Bretteville - Norrey,19555
+Caffiers,6298
+Calais,1343647
+Cannes La Bocca,239710
+Carpentras,186567
+Chabanais,6885
+Champagnole,27213
+Chapeauroux,311
+Châteauneuf-sur-Charente,47548
+Chaumont-en-Vexin,482795
+Chedde,22703
+Cintegabelle,98714
+Compans,40731
+Corrèze,3665
+Cravant - Bazarnes,12819
+Creutzwald,8150
+Dirinon,2467
+Écouen - Ézanville,1886129
+Épinal,1429632
+Fos-sur-Mer,11643
+Foug,10217
+Fréjus - Saint-Raphael Autotrain,4175
+Fumay,95133
+Gestel,7922
+Grande-Synthe,3812
+Guillerval,18006
+Hymont - Mattaincourt,1537
+Issy Val de Seine,6228280
+Ivry-sur-Seine,4899522
+Kilstett,96973
+La Brillanne - Oraison,41003
+La Chaize-le-Vicomte,4219
+La Ferté-Alais,496233
+La Fontaine,4910
+La Hume,158726
+La Rivière-Drugeon,17667
+L'Abbaye,865256
+Lavoûte-sur-Loire,9780
+Le Bouscat - Saint-Germaine,0
+Le Creusot,141019
+Le Genest-Saint-Isle,49794
+Acheux - Franleu,898
+Andelot-en-Montagne,9918
+Angoulins sur Mer,14955
+Arbanats,40206
+Artix,41904
+Aubiet,8221
+Auray,988235
+Bailleul-Sir-Berthoult,1035
+Barr,378638
+Bartenheim,140142
+Baziège,74680
+Bazoches,10352
+Beauvoisin,552
+Bellenaves,6510
+Bena Fanes,2
+Blanzy,7439
+Blois - Chambord,1918919
+Bogny-sur-Meuse,73728
+Breteil,81703
+Brunoy,4604922
+Cernay (Val-d'Oise),2993023
+Chabris,14791
+Chambly,813319
+Chambourg-sur-Indre,14479
+Chasse-sur-Rhône,161627
+Château-Gaillard,3856
+Allée de la Tour Rendez-Vous,690917
+Coarraze - Nay,31465
+Conches-en-Ouche,101292
+Avesnes-sur-Helpe,226339
+Deluz,1868
+Dercy - Froidmont,13255
+Ebblinghem,26163
+Batz-sur-Mer,8915
+Exideuil,834
+Bédarieux,17230
+Fourmies,253606
+Beillant,396
+Harfleur Halte,4463
+Belleville,49298
+Bernay,544110
+Héricourt,189731
+Biarritz,527980
+Igny,475777
+Bourg-Madame,7061
+La Garenne-Colombes,3995177
+Langeac,23675
+Brioude,87560
+Le Perray-en-Yvelines,764750
+Caulnes,27383
+Le Teil,9167
+Chinon,156720
+Les Essarts-le-Roi,896622
+Dompierre Sept Fons,17781
+Les Praz de Chamonix,5497
+Évry Val de Seine,1045105
+Lille Flandres,23772895
+Foix,308721
+Fouilloy,478
+Frénouville - Cagny,10752
+Gourland,1608
+Houilles - Carrières-sur-Seine,13827319
+Hyères,248414
+Issou - Porcheville,201878
+La Ferté-Milon,123281
+L'Isle-sur-la-Sorgue - Fontaine-de-Vaucluse,178383
+Livry-sur-Seine,93577
+La Gorp,29584
+Le Burg,517
+Velars-sur-Ouche,4737
+Mesvres,2974
+Mitry - Claye,2989451
+Vitry-le-François,278280
+Montluçon,475707
+Morez,26514
+Moustéru,244
+Mulhouse,6601410
+Neuvic,35120
+Nomain,4678
+Nouan-le-Fuzelier,39077
+Nozières - Brignon,7330
+Oullins,162112
+Pas des Lanciers,161199
+Peille,8002
+Pontarlier,220621
+Pontrieux,5943
+Pont-sur-Yonne,118693
+Provenchères-sur-Fave,5463
+Pruniers-en-Sologne,6279
+Remoulins,0
+Renescure,20960
+Reuilly,20358
+Rezé Pont Rousseau,141414
+Ronchin,47404
+Rouffach,227881
+Saint-André-de-Corcy,296470
+Saint-André-lez-Lille,17216
+Saint-Armel,12016
+Saint-Aulaire,333
+Saint-Chamas,57814
+Saint-Cyprien,8168
+Saint-Cyr-l'École,5152121
+Sainte-Pazanne,286259
+Saint-Étienne-du-Rouvray,25593
+Saint-Hilaire - Saint-Nazaire,57959
+Saint-Jean-de-Losne,47875
+Saint-Marcel,15702
+Saint-Nazaire,1129524
+Saint-Pé-de-Bigorre,2371
+Saint-Pierre-d'Albigny,120717
+Saint-Pierre-sur-Dives,35797
+Salomé,13952
+Sens,1505422
+Servon-sur-Vilaine,107563
+Sévérac-d'Aveyron,20906
+Tarascon-sur-Ariège,49294
+Tenay - Hauteville,32579
+Tonneins,217313
+Troyes,1411151
+Valdieu,0
+Varennes-sur-Fouzon,2181
+Vendôme,68399
+Vergèze - Codognan,266238
+Versailles Château Rive Gauche,8748796
+Villereversure,5430
+Villers-Cotterêts,520736
+Villers-sur-Mer,6884
+Vinça,927
+Waligator Parc,6588
+Aime - La Plagne,101243
+Allée Royale,0
+Aubiat,4419
+Avesnelles,6201
+Balbigny,110115
+Ballan-Miré,38356
+Beaucaire,9525
+Beynost,183705
+Biache-Saint-Vaast,60233
+Blonville-sur-Mer - Benerville,1977
+Brandérion,2008
+Brax - Léguevin,332245
+Bréval,387979
+Brimeux,1431
+Briouze,32692
+Carmaux,100213
+Carnoët - Locarn,2918
+Casino Lacroix Laval,20468
+Caussade,104795
+Château-du-Loir,161909
+Châteaudun,136683
+Chaville Rive Gauche,1180143
+Clamecy,25616
+Courcelles-sur-Nied,30617
+Cransac,3690
+Croix - Wasquehal,10385
+Cuers - Pierrefeu,38719
+Daours,26913
+Denain,28346
+Dijon Porte Neuve,149762
+Embrun,141516
+Épanvilliers,1149
+Épinay-sur-Orge,2902925
+Escaudœuvres,49
+Étalans,45347
+Fontainebleau - Avon,4182635
+Gironde-sur-Dropt,2968
+Gramat,16898
+Grésy-sur-Isère,14943
+Halsou - Larressore,13
+Haluchère Batignolles,88181
+Hellemmes,4392
+Isles - Armentières - Congis,100521
+Issoire,518082
+Iteuil,9591
+Joigny-sur-Meuse,21861
+Joué-lès-Tours,64733
+La Chaussée-Saint-Victor,1940
+La Clayette - Baudemont,29159
+La Coquille,20926
+La Jonchère-Saint-Maurice,13240
+La Mothe-Saint-Héray,2827
+La Roche-sur-Foron,468437
+La Tricherie,19769
+Lavaveix-les-Mines,1094
+Le Grand Jardin,23324
+Le Pouliguen,59068
+Le Trayas,6564
+Le Tréport - Mers-les-Bains,56461
+Les Ardoines,2462788
+Les Bons Pères,1070
+Les Noues,1724995
+Les Salelles,1
+Les Saules,1345018
+Lisieux,1417690
+Longjumeau,568054
+Lorraine TGV,1078899
+Luant,924
+Lus-la-Croix-Haute,5950
+Margaux,27136
+Marles-en-Brie,354368
+Melun,14897282
+Ménil Flin,2019
+Merxheim,49348
+Meursault,16038
+Miribel,297940
+Monaco - Monte-Carlo,5848796
+Montauban Ville Bourbon,1401464
+Montgeron - Crosne,4348527
+Montigny-sur-Loing,216959
+Mulhouse Zu Rhein Tram-Train,0
+Ogeu-les-Bains,7582
+Ollioules - Sanary-sur-Mer,390187
+Orgerus - Béhoust,219288
+Osny,530495
+Ossun,954
+Pointe de Grave,534
+Pont de Dore,68005
+Pont de Sallaumines,11080
+Pont du Garigliano - Hôpital Européen Georges Pompidou,3094718
+Pouilly-sur-Loire,10062
+Quincieux,50481
+Raismes,37624
+Rennes,12583389
+Rolleville,910
+Romans - Bourg-de-Péage,461185
+Rosult,64914
+Rozières-sur-Mouzon,27
+Saint-Chély-d'Apcher,36898
+Saintes,649829
+Saint-Pol-de-Léon,12652
+Saint-Saviol,36325
+Saint-Sulpice - Auteuil,142779
+Sauto,86
+Servoz,11302
+Sèvres - Ville-d'Avray,2063088
+Seyssel - Corbonod,64114
+Suresnes Mont Valérien,2559923
+Talence Médoquine,0
+Teting-sur-Nied,1778
+Thann Centre,25570
+Tronsanges,4861
+Tullins Fures,376947
+Vernaison,75963
+Vertou,90625
+Vervins,63320
+Viaduc Sainte-Marie,847
+Vichy,1489233
+Villedieu-les-Poêles,69944
+Vincelles,2922
+Vis à Marles,36675
+Vittel,66226
+Volvic,8183
+Voves,27688
+Wattignies - Templemars,66457
+Yerres,3764066
+Abbeville,924890
+Ablon-sur-Seine,1427319
+Albigny - Neuville,242051
+Alès,523513
+Arnèke,117986
+Aurillac,160641
+Beautiran,223526
+Belz - Ploemel,1187
+Bidos,0
+Bondy,12955985
+Bonneval,43229
+Bouffémont - Moisselles,962706
+Broye,5896
+Cahors,448317
+Castelsarrasin,86276
+Cérons,246131
+Chamousset,26523
+Champigneulles,18940
+Chauny,583290
+Chevillon,2683
+Clermont de l'Oise,1154895
+Colombes,6039242
+Combs-la-Ville - Quincy,4396308
+Coron de Méricourt,30520
+Dammartin - Juilly - Saint-Mard,876390
+Dax,1121643
+Deûlémont,894
+Dissay,27494
+Dommartin - Remiencourt,8177
+Écouflant,1380
+Elbeuf - Saint-Aubin,290970
+Erstein,610637
+Fontaine-le-Port,59224
+Futuroscope,163611
+Gaillac,288958
+Gambsheim,200663
+Gardonne,33820
+Génolhac,26947
+Gilly-sur-Loire,6047
+Groisy - Thorens-Glières,63268
+Hénin-Beaumont,570879
+Hoerdt,246304
+Houlgate,14511
+Issy-les-Moulineaux,2476163
+Itxassou,21
+Jaunay-Clan,27393
+Kédange,6435
+La Borne Blanche,254019
+La Ville Gozet,777
+Labège Innopole,215599
+Laifour,15579
+Laissey,12249
+Laroche - Migennes,510598
+Lavaur,193336
+Le Mans,8127475
+Les Cabrils,92
+Les Cauquillous,16376
+Les Laumes Alésia,208438
+Les Vallées,4079450
+L'Isle-Jourdain,327705
+L'Isthme,2352
+Lourches,10803
+Maisons-Laffitte,7549498
+Marchezais - Broué,364655
+Marmagne sous Creusot,275
+Marquise - Rinxent,213501
+Marquixanes,567
+Marvejols,33040
+Masseret,6345
+Massy - Verrières,292092
+Mauzé-sur-le-Mignon,52534
+Mer,282408
+Méry-sur-Oise,636775
+Mionnay,100975
+Moissac,81273
+Montbazon,12330
+Montreuil sur Mer,57554
+Neuville-sur-Sarthe,7769
+Nogent-le-Rotrou,518930
+Paimpol,50181
+Peyrilhac - Saint-Jouvent,131
+Pont de l'Alma,4469086
+Pont-à-Vendin,69868
+Port-la-Nouvelle,74666
+Quédillac,9223
+Rethel,438181
+Rive-de-Gier,823377
+Rivesaltes,82009
+Roquesérière - Buzet,4009
+Saint-Antoine-de-Breuilh,13132
+Saint-Avold,333759
+Saint-Béron - La Bridoire,17741
+Sainte-Cécile-d'Andorge,1303
+Saint-Junien,22508
+Saint-Léger-sur-Dheune,7003
+Saint-Ouen-l'Aumône Quartier de l'Église,482195
+Saint-Péray,1681
+Saint-Romain-de-Popey,23578
+Saint-Romain-le-Puy,47757
+Selles-sur-Cher,27074
+Seltz,38779
+Somain,463357
+Tain-l'Hermitage - Tournon,564523
+Theillay,20697
+Thiers,57483
+Tiercé,146906
+Tours,5944257
+Toury,134027
+Us,121370
+Varennes-sur-Allier,83620
+Vernon - Giverny,2177390
+Vézelise,20218
+Viarmes,264164
+Viévola,159
+Villefranche-de-Lauragais,274888
+Andrésy,583871
+Annappes,883
+Anthéor Cap Roux,4098
+Arcy-sur-Cure,2249
+Aurec-sur-Loire,70722
+Avignonet-Lauragais,28211
+Avion,79387
+Bannalec,23529
+Bénestroff,7232
+Bessay-sur-Allier,8474
+Bibliothèque François Mitterrand,28099826
+Bonnières-sur-Seine,789125
+Boussy-Saint-Antoine,3725311
+Bouthéon,36970
+Campagne-sur-Aude,26
+Carentan,241097
+Castelnaudary,368305
+Castelnau-d'Estrétefonds,259846
+Cavaillon,242103
+Cavignac,30154
+Chaingy Fourneaux Plage,10526
+Chars,204576
+Chasseneuil-du-Poitou,9702
+Chissay-en-Touraine,7393
+Cires-lès-Mello,106980
+Clacy - Mons,769
+Clermont La Rotonde,18103
+Condé-sur-Huisne,18717
+Connerré - Beillé,213306
+Couzon-au-Mont-d'Or,39429
+Diarville,2125
+Docelles - Cheniménil,5535
+Égly,483439
+Épluches,68305
+Escalquens,63141
+Feuquerolles,574
+Feuquières - Fressenneville,19122
+Flaxlanden,14723
+Fontaines-d'Ozillac,80
+Givors Canal,28052
+Grandvilliers,56726
+Grasse,333365
+Grigny le Sablon,60721
+Hargarten-aux-Mines - Falck,3061
+Herrlisheim-près-Colmar,47744
+Hirson,161369
+Imphy,39324
+Jarrie - Vizille,29168
+Jouy,118183
+Juan les Pins,640609
+Kruth,25185
+La Bâthie,64
+La Charité-sur-Loire,197943
+La Frayère,54379
+La Hutte Coulombiers,16714
+La Rochelle Porte Dauphine,84310
+Laillé,24140
+Lalbenque - Fontanes,7450
+Lamballe,519668
+Lapeyrouse,4359
+Le Creusot - Montceau-les-Mines - Montchanin TGV,852578
+Lentilly,330415
+Les Églisottes-et-Chalaures,12777
+Les Houches,19240
+Longueil-Sainte-Marie,43509
+Loos-en-Gohelle,9863
+Louroux-de-Bouble,3372
+Lyon Perrache,7441559
+Magland,20754
+Mantes-la-Jolie,9474592
+Marans,1423
+Mareil-sur-Mauldre,71077
+Margival,37
+Massérac,11547
+Maubeuge,742558
+Méricourt - Ribemont,29761
+Meulan - Hardricourt,464652
+Meyrargues,68670
+Mézériat,43827
+Monnaie,28395
+Montivilliers,35185
+Mouans-Sartoux,157904
+Munchhausen,3784
+Murat,21430
+Naintré,30103
+Obermodern-Zutzendorf,242664
+Onzain - Chaumont-sur-Loire,281944
+Ormoy-Villers,31704
+Oudon,98238
+Ourscamp,3527
+Pierreville,1906
+Pont-Sainte-Maxence,1045065
+Prades - Molitg-les-Bains,4797
+Presles Courcelles,308675
+Ris-Orangis,1668234
+Roubaix,138692
+Rountzenheim,34186
+Saint-Chamond,842310
+Saint-Cloud,8611117
+Saint-Denis-de-Pile,24944
+Sainte-Colombe Septveilles,127795
+Sainte-Lizaigne,2626
+Saint-Étienne Le Clapier,71280
+Saint-Maixent-L'École,252440
+Saint-Martin-de-Crau,89200
+Saint-Martin-le-Beau,50221
+Saint-Pierre-la-Cour,48323
+Saint-Quentin-Fallavier,248046
+Saint-Thégonnec,536
+Salon-de-Provence,282394
+Sarcelles - Saint-Brice,5570586
+Savy-Berlette,36355
+Schirmeck - La Broque,401819
+Sévérac,964
+Souillac,113808
+Sury-le-Comtal,21352
+Thuès les Bains,354
+Tournon,186
+Trappes,4341910
+Urmatt,167355
+Vaires - Torcy,2154317
+Valence,3262897
+Verrey-sous-Salmaise,25966
+Versailles Chantiers,24191310
+Villeherviers,9107
+Vougeot - Gilly-lès-Cîteaux,41974
+Wambrechies,1292
+Aéroport Charles de Gaulle 2 TGV,13021148
+Alet-les-Bains,95
+Cinq-Mars-la-Pile,115980
+Assat,236
+Audun-le-Roman,10122
+Cormeilles-en-Parisis,3651596
+Courthézon,26800
+Azerailles,15799
+Barjac,4
+Dettwiller,163089
+Bas Évette,6166
+Épinay - Villetaneuse T11,0
+Beau Marais,1292
+Flez-Cuzy - Tannay,810
+Herchies,5587
+Bersac-sur-Rivalier,4818
+Hombourg-Haut,4927
+Houdemont,5255
+Bourg-en-Bresse,2230804
+Jarnac,43809
+Bourron-Marlotte - Grez,103948
+Laboissière - Le Déluge,17744
+Lamonzie-Saint-Martin,1321
+Bourth,385
+Le Blanc-Mesnil,3698307
+Brunstatt,0
+Le Puy-en-Velay,314622
+Châteaulin,39666
+Le Val d'Or,1324800
+Clermont-Ferrand,4647177
+Corbehem,34093
+Crouy,457
+Dangé-Saint-Romain,14147
+Dardilly Le Jubin,53696
+Domfront-en-Champagne,12836
+Les Martres-de-Veyre,209797
+Épinay-sur-Seine,2700882
+Lesquin,219147
+Faremoutiers - Pommeuse,265345
+Limeyrat,674
+La Ferté-Saint-Aubin,145867
+Loches,280681
+La Seyne - Six-Fours,349675
+Longueville-sur-Scie,21388
+La Verpillière,937806
+Louhans,28046
+Lamotte-Beuvron,252593
+Loulay,984
+Langogne,26222
+Luzarches,353586
+Magnac - Vicq,14010
+Malaunay - Le Houlme,94757
+Mamirolle,18392
+Le Raincy - Villemomble - Montfermeil,9054018
+Le Verdon-sur-Mer,7548
+Les Portes de Saint-Cyr,0
+Limoux,6786
+Loivre,30100
+Longwy,539197
+Luxeuil-les-Bains,29914
+Maisons-Alfort - Alfortville,14171754
+Mâlain,35307
+Malause,1263
+Marssac-sur-Tarn,8842
+Mervans,7124
+Montbizot,29633
+Muret,1191508
+Nieul,4756
+Niversac,8202
+Novillars,7068
+Nuits sous Ravières,31124
+Orchamps,49207
+Pessac,931699
+Poligny,80386
+Pont-à-Mousson,1209166
+Pougues-les-Eaux,17385
+Quiberon,119998
+Ranspach,22381
+Roche-lez-Beaupré,6423
+Romilly-sur-Seine,344066
+Rosporden,187865
+Rouillé,7773
+Royan,297748
+Ruffec,96835
+Saint-Jacques-de-la-Lande,12966
+Saint-Jean-de-Maurienne Arvan,396826
+Saint-Mars-la-Brière,16442
+Santenay les Bains,8292
+Sarrebourg,901736
+Savennières - Béhuard,56626
+Soissons,777352
+Stade de France Saint-Denis,9893704
+Suèvres,63
+Thésée,4145
+Thiaville-sur-Meurthe,1724
+Thieux - Nantouillet,20529
+Thionville,2828165
+Thouars,52019
+Tillières-sur-Avre,129
+Torpes - Boussières,2288
+Tournay,21615
+Marquette,6
+Maurecourt,573999
+Vieilleville,2273
+Mazamet,60454
+Villeneuve-la-Guyard,150250
+Villennes-sur-Seine,726073
+Montlaur,3554
+Vulaines-sur-Seine - Samoreau,57163
+Moosch,36129
+Abbaretz,35989
+Albens,86131
+Andilly,0
+Anzeling,791
+Asnières-sur-Seine,13008898
+Assier,10321
+Auneau,32939
+Avranches,28911
+Berlaimont,19691
+Berthelming,19951
+Bessancourt,635190
+Bièvres,493181
+Bois-d'Oingt - Légny,49282
+Boucoiran-et-Nozières,1106
+Bourgtheroulde - Thuit-Hébert,2591
+Brion - Laizy,5350
+Bruges,26452
+Cambo-les-Bains,21789
+Cap-d'Ail,67959
+Cergy Préfecture,11996226
+Chalonnes-sur-Loire,254597
+Champagne-Ardenne TGV,1207534
+Charmes,360765
+Cherbourg-en-Cotentin,731228
+Chindrieux,15915
+Corps-Nuds,62696
+Couze,1459
+Deuil - Montmagny,3351403
+Dieupentale,97030
+Enghien-les-Bains,7574604
+Espéraza,335
+Eymoutiers Vassivière,39292
+Fère-en-Tardenois,12074
+Flavy-le-Martel,14706
+Forges d'Abel,174
+Gemeaux,20887
+Don - Sainghin,293755
+Gerzat,29522
+Auffay,247195
+Golfech,1896
+Ermont - Eaubonne,21275454
+Grenoble Universités - Gières,758231
+Auvers-sur-Oise,121177
+Grésy-sur-Aix,67310
+Fraisses - Unieux,943
+Haguenau,1993420
+Avord,26562
+Heiligenberg - Mollkirch,26619
+Gadagne,10342
+Hoenheim Tram,74593
+Bazancourt,216728
+Houdan,1026284
+Goussainville,4912463
+Hunspach,6380
+Istres,75367
+Irigny Yvours,0
+Blangy-sur-Bresle,32310
+Issoudun,212196
+Joinville,68019
+La Bachellerie,957
+Boigneville,53891
+La Celle-Saint-Cloud,2006487
+La Défense Grande Arche RER E,0
+La Pomme,4165
+Breteuil,39090
+La Poterie,33870
+La Loupe,456318
+Lafarge,7759
+Brou,74059
+Lamanon,24474
+La Penne-sur-Huveaune,53456
+Lamarche,1019
+Chamonix-Mont-Blanc,190371
+Landaul - Mendon,17177
+Châteaubourg,487793
+Landévant,40203
+Lacelle,854
+L'Ariane La Trinité,14802
+Collioure,89884
+Laroque-Timbaut,491
+Cordemais,29540
+Le Lioran,25580
+Le Luc - Le Cannet,38783
+Le Monastier-Pin-Moriès,531
+Donchery,21570
+Le Pallet,183978
+Dourdan La Forêt,273548
+L'Isle-Adam - Parmain,849272
+Drap - Cantaron,28312
+Longecourt-en-Plaine,6444
+Les Tines,2415
+Longroy - Gamaches,3376
+Faulquemont,226840
+Loriol-sur-Drôme,55570
+Liancourt-Saint-Pierre,30159
+Lure,245876
+Garches - Marnes-la-Coquette,1797137
+Magenta,45905097
+Lons-le-Saunier,442755
+Martigné-Ferchaud,18431
+Lamothe-Landerron,3541
+Metzervisse,6867
+Maillé,19791
+Montaigu,403421
+Lardy,447043
+Montbard,529586
+Laval,1664147
+Montfort-sur-Meu,396801
+Laval-de-Cère,627
+Montroc le Planet,3052
+Le Bras de Fer,2937923
+Montrond-les-Bains,115146
+Le Meux - La Croix-Saint-Ouen,33071
+Narbonne,1799799
+Le Plessis Chenet,45980
+Nonant-le-Pin,28
+Le Rouget,14420
+Noyon,746938
+Les Arcs - Draguignan,914408
+Nurieux-Volognat,24107
+Les Perrières,1717
+Ondres,7220
+Luc-en-Diois,5830
+Orangis Bois de l'Épine,2425727
+Luxé,22633
+Orry-la-Ville - Coye,1613231
+Magneux - Courlandon,19094
+Oyonnax,103838
+Marsac-sur-L'isle,0
+Ozoir-la-Ferrière,2353072
+Meaux,8321142
+Paray-le-Monial,171696
+Menton,1966341
+Plaisir - Grignon,3129448
+Meudon,1275747
+Plénée-Jugon,11362
+Miraumont,17180
+Plouigneau,1204
+Molsheim,1583824
+Pontanevaux,36131
+Monéteau - Gurgy,17069
+Pont-Saint-Vincent,36445
+Montérolier - Buchy,33569
+Pornichet,130932
+Montreuil-sur-Ille,304407
+Porte de Clichy,4347686
+Nevers,1094729
+Questembert,137833
+Notre-Dame de Briançon,5632
+Reims Maison Blanche,37825
+Obernai,648453
+Revigny-sur-Ornain,99365
+Orthez,214120
+Rives,425658
+Penthièvre,1310
+Rœux,23362
+Pins-Justaret,251956
+Saillans,9405
+Plouaret Trégor,150939
+Saint-Brice-sur-Vienne,149
+Plouvara - Plerneuf,1176
+Saint-Christophe-Vallon,7273
+Pompey,60930
+Sainte-Foy-la-Grande,223337
+Porchefontaine,956155
+Saint-Germain-sur-Ille,41942
+Prunay,15516
+Saint-Louis,1151337
+Puyoô,44584
+Saint-Ouen-l'Aumône Liesse,1593032
+Raedersheim,43876
+Saint-Roch,71790
+Richwiller,0
+Sarlat-la-Canéda,54155
+Roppenheim,15631
+Sarliève - Cournon,38706
+Rosny Bois Perrier,6381483
+Serquigny,29582
+Ruminghem,24833
+Sierentz,314449
+Sain-Bel,190384
+Sin-le-Noble,59507
+Saint-Amand-les-Eaux,849569
+St-Eulien,50
+Sainte-Gauburge,3578
+Tantonville,391
+Saint-Étienne-de-Montluc,97388
+Tergnier,481660
+Saint-Gervais-les-Bains Le Fayet,486994
+Thiennes,2180
+Saint-Léonard-de-Noblat,44277
+Tournus,346205
+Saint-Louis les Aygalades,30
+Trie-Château,57753
+Saint-Pierre-en-Faucigny,47984
+Urt,2153
+Saint-Pierre-le-Moûtier,9946
+Ussel,70375
+Saint-Yrieix-la-Perche,27730
+Valence TGV Rhône-Alpes Sud,3845327
+Sarrance,61
+Villetaneuse Université,0
+Sept-Saulx,6499
+Vitrolles Aéroport Marseille Provence,800001
+Trith-Saint-Léger,9793
+Vitry-sur-Seine,4636524
+Val-de-Reuil,619331
+Watten - Éperlecques,95658
+Vanves - Malakoff,1409674
+Wingen-sur-Moder,164203
+Vendeuvre-sur-Barse,43824
+Venerque - Vernet,235599
+Maurois,1118
+Versigny,6698
+Menars,131
+Villers-Saint-Sépulcre,9084
+Menton Garavan,264983
+Voyenne,6586
+Wesserling,44627
+Messac - Guipry,316615
+Montaignac-Saint-Hippolyte,759
+Monteux,45716
+Montreuil-sur-Thérain,5185
+Mundolsheim,73530
+Nancy,11997104
+Nîmes,6323409
+Noyelles-sur-Mer,69462
+Pagny-sur-Meuse,3962
+Pierrefitte - Stains,8580947
+Pont de Briques,4158
+Pont de Rungis Aéroport d'Orly,831672
+Pont-Saint-Esprit,0
+Portet Saint-Simon,430877
+Redon,1014871
+Reichshoffen,191628
+Reignier-Ésery,44274
+Rixheim,254103
+Rosières-aux-Salines,193328
+Sablé-sur-Sarthe,677921
+Saint-Cyr-en-Val La Source,77618
+Saint-Georges-d'Aurac,7872
+Saint-Georges-de-Commiers,8558
+Saint-Jean-de-Luz - Ciboure,391674
+Saint-Just-en-Chaussée,668230
+Saint-Mathurin-sur-Loire,98549
+Saint-Michel - Valloire,88775
+Saint-Sulpice (Tarn),528895
+Simandre-sur-Suran,12713
+Staffelfelden,67839
+Stains La Cerisaie T11,0
+Tourcoing,211786
+Val-de-Vesle,13162
+Vaulry,115
+Vernou-la-Celle-sur-Seine,55281
+Vimy,18525
+Achiet-le-Grand,92018
+Aiguillon,92826
+Argenteuil,14929217
+Ascq,14630
+Aubin-Saint-Vaast,46
+Baillargues,159532
+Ballersdorf,0
+Banyuls-sur-Mer,73499
+Bas - Monistrol-sur-Loire,98801
+Bayon,182594
+Bellignat,7198
+Bertry,6637
+Beuvry lès Béthune,14810
+Bigny,2098
+Bischoffsheim,127673
+Boisset,174
+Bologne,3077
+Bréauté - Beuzeville,621423
+Bruyères,62840
+Cadaujac,41806
+Capvern,8146
+Chantenay-Saint-Imbert,7487
+Châteaubriant,132640
+Châteauneuf-sur-Cher,13422
+Château-Renault,66646
+Chemillé-en-Anjou,222088
+Chilly-Mazarin,998852
+Comines,3343
+Cros de Cagnes,179327
+Darsac,7577
+Drefféac,2799
+Écommoy,109245
+Épône - Mézières,1388532
+Èze,95155
+Fleurville - Pont-de-Vaux,16776
+Franconville - Le Plessis-Bouchard,5593007
+Franois,24509
+Frontenex,30446
+Gandrange - Amnéville,10354
+Gannes,2426
+Garancières - La Queue,321234
+Agen,1478938
+Guéthary,18061
+Ailly-sur-Noye,143798
+Juvisy-sur-Orge,38614086
+Aix-en-Provence TGV,5212927
+Kerhuon,38793
+Aixe-sur-Vienne,8442
+Keskastel,48090
+Albi Madeleine,63723
+La Chapelle-sur-Loire,2568
+Altkirch,302676
+La Douzillère,17749
+Argelès-sur-Mer,156551
+La Ferté-Bernard,442860
+Ars-sur-Moselle,137841
+La Grave d'Ambarès,16367
+Auch,290912
+La Méaugon,45
+Audruicq,288767
+La Norville - Saint-Germain-lès-Arpajon,624240
+Aumale,1926
+La Rivière de Mansac,89
+Aumont-Aubrac,7840
+La Roche-Maurice,10990
+Avenue du Président Kennedy Maison de Radio France,1832910
+La-Voulte-sur-Rhône,2053
+Baisieux,37822
+Le Cendre - Orcet,181096
+Base Aérienne,0
+Le Haut Banc,6543
+Beaucroissant,0
+Le Mée-sur-Seine,2431688
+Bécon les Bruyères,11668320
+Le Stade,2537738
+Belloy - Saint-Martin,173862
+Les Bossons,6857
+Béziers,1572243
+Les Flachères,1893
+Biot,314143
+Les Moussoux,2264
+Bons-en-Chablais,127442
+Les Mureaux,3943190
+Bourgneuf-en-Retz,11131
+L'Hermitage - Mordelles,41392
+Breil-sur-Roya,51425
+Limoux Flassian,4224
+Brignais,256171
+Lorient Bretagne Sud,1668636
+Busigny,54060
+Luçay-le-Mâle,15277
+Carignan,31371
+Lyon Saint-Exupéry TGV,1552063
+Cercottes,29910
+Magalas,2018
+Château-Arnoux-Saint-Auban,39276
+Maisse,219092
+Cholet,690784
+Marsac,4083
+Cize - Bolozon,2132
+Millas,364
+Clelles - Mens,24319
+Montataire,26930
+Clermont-en-Argonne,197
+Montceau-les-Mines,56742
+Colomiers Lycée International,318979
+Mont-Dore,11683
+Condat - Le Lardin,33378
+Montlouis-sur-Loire,21804
+Conflans - Jarny,135639
+Montpaon,530
+Cosne-Cours-sur-Loire,243051
+Montpon-Ménestérol,167973
+Crêches-sur-Saône,19655
+Mont-sur-Meurthe,12404
+Cugand,5988
+Nanterre La Folie,0
+Égletons,34935
+Nîmes Pont du Gard,0
+Esbly,2166527
+Noizay,3212
+Eurville,1265
+Noyal - Acigné,143357
+Fleurieux-sur-l'Arbresle,86131
+Objat,7532
+Fors,28785
+Oermingen,37456
+Gardanne,646283
+Paris Est,44081786
+Garges - Sarcelles,17191818
+Petit Jouy - Les Loges,183539
+Générac,354
+Peyrehorade,20360
+Gien,127974
+Pierrelaye,1207581
+Gundershoffen,75320
+Pont de la Deûle,23457
+Hatrize,1601
+Preignac,7319
+Heming Mairie,564
+Reignac-sur-Indre,49890
+Issé,21166
+Retournac,40724
+La Bassée - Violaines,301583
+Rosny-sous-Bois,5384161
+La Chapelle Centre,20869
+Rully,24306
+La Chapelle-Saint-Mesmin,6525
+Saillat - Chassenon,1865
+La Grande-Paroisse,63652
+Saint-Cyr Les Lecques - La Cadière,323254
+La Ricamarie,11867
+Saint-Denis,32140562
+L'Aiguille,5492
+Sainte-Eulalie - Carbon-Blanc,11962
+Lalinde,22561
+Sainte-Maure - Noyant,145733
+Lannion,212904
+Saint-Fargeau-Ponthierry,111544
+Le Havre Graville,655
+Saint-Florent-sur-Cher,17712
+Le Theil-de-Bretagne,29396
+Saint-Genouph,1025
+Le Vernet d'Ariège,12612
+Saint-Leu-la-Forêt,2203356
+Lens,2132431
+Saint-Macaire,10543
+Lesseux - Frapelle,344
+Saint-Nom-la-Bretèche Forêt de Marly,1426316
+Leval,1661
+Saint-Savinien,14410
+Liart,22
+Saint-Symphorien-de-Marmagne,49
+Liévin,37700
+Saint-Vallier sur Rhône,355464
+Limeray,7109
+Sarreguemines,531410
+L'Isle-d'Abeau,286944
+Sausset-les-Pins,88608
+Longueville,780859
+Savenay,562043
+Louveciennes,949312
+Sedan,409997
+Mâcon,1529635
+Sénas,19725
+Matzenheim,32089
+Séon Saint-Henri,1104
+Mauzac-et-Grand-Castang,1639
+Serres,17529
+Mérenvielle,54960
+Sillé-le-Guillaume,125028
+Miramas,796076
+Taillebourg,252
+Monestier-de-Clermont,29440
+Tournan-en-Brie,2128614
+Montaut Bétharram,414
+Traou Nez,139
+Montchanin,100200
+Turckheim,50446
+Montfavet,21094
+Ustaritz Jatxou,2114
+Montpellier Sud de France,0
+Valenciennes,3965073
+Montreuil-Bellay,7024
+Valognes,285872
+Moult - Argences,52358
+Vaudagne,323
+Nanteuil-le-Haudouin,492945
+Veauche - Saint-Galmier,113417
+Neufchâtel-Hardelot,10990
+Verneuil-sur-Serre,5774
+Neuillé-Pont-Pierre,18864
+Vienne,1585826
+Nexon,48459
+Villeneuve-la-Comtesse,2463
+Nézel - Aulnay,79481
+Villenouvelle,17963
+Nogent - Le Perreux,4716682
+Noisy-le-Sec,16693722
+Nortkerque,2749
+Orchies,1165755
+Orly Ville,1814964
+Ouges,8819
+Pagny-le-Château,8135
+Plouharnel - Carnac,2590
+Polliat,6422
+Pont de Bois,19530
+Pontchaillou,272932
+Pontrieux Halte,4910
+Quesnoy-sur-Deûle,1077
+Rabastens - Coufouleux,169774
+Remy,7048
+Riedseltz,6855
+Saillagouse,1847
+Saint-Amand-Longpré,3228
+Saint-Avre - La Chambre,73613
+Saint-Brieuc,1522386
+Saint-Claude,33303
+Saint-Égrève Saint-Robert,54489
+Saint-Émilion,52982
+Saint-Étienne Bellevue,139963
+Saint-Georges-de-Luzençon,11473
+Saint-Hilaire-au-Temple,857
+Saint-Médard-de-Guizières,31399
+Saint-Médard-d'Eyrans,55372
+Saint-Pierre-des-Corps,4446995
+Saint-Rambert-d'Albon,354871
+Saint-Remy-en-l'Eau,632
+Saint-Seurin-sur-l'Isle,113359
+Saint-Victor - Thizy,18268
+Sarralbe,4459
+Schweighouse-sur-Moder,18739
+Sélestat,2104561
+Sisteron,59324
+Solignac - Le Vigen,2572
+Vallorcine,8620
+Vaux-et-Chantegrue,377
+Vern-sur-Seiche,9368
+Vic-le-Comte,270885
+Vidauban,9173
+Vif,9544
+Villers-Saint-Paul,76135
+Vivonne,43995
+Voiron,1274592
+Vosves,34075
+Alaï,21972
+Anchamps,6400
+Aubin,6528
+Audrieu,16984
+Barenton-Bugny,9537
+Beaulieu-sur-Mer,565969
+Beauvoir-sur-Niort,22629
+Belvezet,201
+Bitche,23357
+Blaisy-Bas,42547
+Bonnemain,6891
+Bordeaux Saint-Jean,14891776
+Boussay - La Bruffière,17921
+Caen,3938070
+Carry-le-Rouet,87905
+Castillon-la-Bataille,187413
+Challans,136259
+Chamalières-sur-Loire,1652
+Chaux-des-Crotenay,1993
+Chirac,87
+Courtalain - Saint-Pellerin,5739
+Coutras,432835
+Crouy-sur-Ourcq,190715
+Cuinchy,47637
+Dives-sur-Mer - Cabourg,26357
+Duppigheim,111309
+Duttlenheim,202676
+Ermont Halte,914634
+Étain,74519
+Freinville Sevran,1144456
+Frouard,41051
+Gazeran,271971
+Gourdon,100610
+Gravelines,20857
+Groslay,1569486
+Guignicourt,157933
+Ham-en-Artois,4195
+Hazebrouck,1793763
+Kurtzenhouse,103240
+La Brigue,3035
+La Fère,168966
+La Ferté-Imbault,13084
+La Membrolle-sur-Choisille,1699
+La Porcherie,4962
+La Roche-sur-Yon,1132205
+La Tour-du-Pin,1025289
+Latour-de-Carol - Enveitg,51611
+Le Dorat,26369
+Le Soler,3056
+Les Ramassiers,12025
+Les Yvris Noisy-le-Grand,889783
+Limay,532193
+Lunéville,1049757
+Lurbe-Saint-Christau,0
+Malesherbes,595428
+Marolles-en-Hurepoix,1287884
+Marseillan Plage,7208
+Montmédy,9503
+Montmélian,588262
+Montmorillon,47460
+Montsoult - Maffliers,1547828
+Mormant,417233
+Mutzig,299946
+Namps - Quevauvillers,1084
+Neuvy-Pailloux,7550
+Nonancourt,14725
+Nouzonville,39711
+Orléans,4446767
+Ostricourt,199904
+Pamiers,443092
+Penhoët,30736
+Pers,411
+Pontchâteau,292744
+Pont-Hébert,326
+Ria-Sirach,269
+Rodez,242820
+Ronchamp,33001
+Rosières-en-Santerre,124958
+Rosny-sur-Seine,326923
+Saint-Germain - Saint-Rémy,476
+Saint-Gilles Lycée Haut-Rhin,67659
+Saint-Joseph le Castellas,9584
+Saint-Malo,1402068
+Saint-Pierre-d'Aurillac,7513
+Saint-Sébastien,5263
+Saint-Senoux - Pléchâtel,19286
+Sanry-sur-Nied,9928
+Simiane-Collongue,156374
+Solliès-Pont,50325
+Stephansfeld,37920
+Tacoignières - Richebourg,186160
+Trois-Puits,377
+Uchaud,2275
+Uzerche,82141
+Valmondois,907771
+Vaucresson,1601731
+Vaux-sur-Seine,371139
+Vayres,18649
+Veigné,21159
+Vert Galant,8215190
+Vieux-Thann,197578
+Villabé,234474
+Villefranche-de-Rouergue,69147
+Villenave-d'Ornon,9619
+Villeneuve-sur-Allier,172
+Villeparisis - Mitry-le-Neuf,4124084
+Virieu sur Bourbre,16332
+Walheim,6043
+Ychoux,120919
+Aiserey,26267
+Aix-les-Bains le Revard,1624127
+Arbois,50090
+Arrou,6001
+Aubigny-en-Artois,63351
+Auboué,4747
+Aulnoye-Aymeries,756182
+Avallon,39727
+Avoudrey,19852
+Avrechy,7219
+Bagnols - Chadenet,540
+Bailly,0
+Bains-les-Bains,4001
+Béthune,1965530
+Bruyères-sur-Oise,102976
+Bussière-Galant,19921
+Chamborigaud,5384
+Champagne-sur-Oise,296487
+Château-Thierry,2565362
+Clères,160881
+Collonges - Fontaines,83330
+Cousance,6757
+Cubzac-les-Ponts,5030
+Culoz,278419
+Damiatte - Saint-Paul,22436
+Dinan,84903
+Distroff,25644
+Dole,1003796
+Domblans - Voiteur,44879
+Dompierre-sur-Helpe,3146
+Douzillac,1234
+Éragny - Neuville,746705
+Err,285
+Feuquières - Broquiers,22632
+Fromental,890
+Gap,446858
+Aiguebelle,67365
+Garchizy,65
+Ambérieu-en-Bugey,1374126
+Gargan,3304052
+Amiens,7195919
+Gertwiller,25690
+Andrézieux-Bouthéon,24472
+Golfe Juan Vallauris,386288
+Angers Maître École,16649
+Graffenwald,79337
+Anvin,19182
+Gragnague,11090
+Argentan,387799
+Granville,353183
+Argentière,16513
+Haubourdin,66832
+Aubusson,7745
+Hermes - Berthecourt,98430
+Bandol,322741
+Herrlisheim,197572
+Beauvais,1603300
+Hombourg-Budange,1212
+Benfeld,452956
+Homécourt,28983
+Bischheim,43357
+Illiers-Combray,183481
+Bohain-en-Vermandois,202770
+Iwuy,7871
+Boisseaux,5618
+Joigny,425487
+Bourbourg,10384
+La Crau,15687
+Bournezeau,1587
+La Mothe-Achard,47771
+Breuillet Village,621695
+La Teste-de-Buch,355115
+Byans-sur-Doubs,11908
+Labouheyre,50611
+Carcassonne,1011434
+Laigné - Saint-Gervais,46203
+Châtel - Nomexy,147867
+Laissac,1612
+Chazay - Marcilly,13632
+Lathus-Saint-Rémy,1099
+Chemilly - Appoigny,2542
+Le Bruel,1
+Chenonceaux,46471
+Le Coudray-Montceaux,93102
+Civrieux-d'Azergues,5073
+Le Teich,196756
+Clerval,47372
+Lérouville,5307
+Clion sur Seugne,42
+Les Clairières de Verneuil,405538
+Colmar Saint-Joseph,87946
+Les Fontinettes,22148
+Coussac-Bonneval,1187
+Les Mais,280
+Coutances,264339
+Lourdes,523115
+Créteil Pompadour,6748141
+Loures - Barbazan,1389
+Croix L'Allumette,1465
+Lutzelbourg,59662
+Digne les Bains,16217
+Maresquel-Ecquemicourt,711
+Donges Halte,10613
+Mareuil-sur-Ourcq,90117
+Ecully - Tassin,188629
+Martigues,52934
+Eichhoffen,17520
+Maule,287328
+Fépin,7440
+Mennessis,10404
+Forbach,446214
+Méru,1004713
+Fougeray - Langon,12838
+Mont-Dauphin - Guillestre,85980
+Fréjus,141235
+Monthermé,167681
+Gournay - Ferrières,13070
+Montluel,487928
+Hachette,6
+Montpellier Saint-Roch,12719479
+Hennebont,106043
+Montsûrs,39516
+Herny,12662
+Mortcerf,107069
+Hesdigneul-lès-Boulogne,28132
+Nantes,15137880
+Huriel,120
+Oderen,26341
+Joncet,29
+Orgon,9142
+Juziers,252094
+Pessac Alouette,239759
+La Fouillouse,7065
+Provins,708317
+La Frette - Montigny,894694
+Puteaux,3058734
+La Meyze,2861
+Rochefort,517418
+La Réole,246650
+Saint-Cyprien Arènes,380889
+La Ville-Dieu-du-Temple,11127
+Saint-Jean-Pied-de-Port,39027
+Lamothe-Montravel,6628
+Saint-Marcellin,598984
+Laneuveville-devant-Nancy,9548
+Saint-Martin d'Étampes,615262
+Le Chénay Gagny,3187642
+Saint-Ouen,3942411
+Aillevillers,6932
+Sannois,3270836
+Angers Saint-Laud,8325666
+Saulon,11223
+Annemasse,977439
+Saulxures,3010
+Arles,782385
+Sérifontaine,7675
+Athis-Mons,1625618
+Sotteville-lès-Rouen,17261
+Aubrives,9739
+Soulac-sur-Mer,32954
+Auchy-lès-Hesdin,9640
+Strazeele,47677
+Balsièges,3
+Surgères,451609
+Blainville - Damelevières,369727
+Tanus,1418
+Blanquefort,145494
+Tarascon,274583
+Bollène La Croisière,178058
+Tassin,291967
+Boran-sur-Oise,42347
+Thézy-Glimont,18617
+Boulazac,0
+Thomery,138257
+Boulouris sur Mer,25803
+Toul,290084
+Bouy,908
+Tricot,56762
+Carbonne,356478
+Trilport,1211959
+Chamonix Aiguille du Midi,3748
+Vauvert,1528
+Champ de Courses d'Enghien,2229912
+Vic-sur-Cère,12489
+Champigny sur Yonne,63772
+Vierzon Forges,2816
+Champlan,0
+Villeneuve-sur-Yonne,51020
+Chessy,26779
+Villers sur Thère,270
+Chèvremont,1111
+Vire,74891
+Coat Guégan,2796
+Viviers-du-Lac,9348
+Cornil,3539
+Weyersheim,200372
+Corseul - Languenan,1326
+Xertigny,1919
+Coulanges-sur-Yonne,3208
+Danjoutin,0
+Dannemarie - Velesmes,26559
+Dieppe,733730
+Domont,2734396
+Druye,13438
+Éloyes,27749
+Entraigues-sur-la-Sorgue,31693
+Épernon,1892494
+Fegersheim - Lipsheim,163744
+Foëcy,24726
+Fourchambault,19230
+Franchet d'Esperey,45306
+Frépillon,314068
+Frévin-Capelle,7262
+Froncles Buxières,33672
+Goxwiller,30676
+Grisolles,92928
+Guéret,83399
+Gujan-Mestras,391948
+Hautmont,72206
+Ingwiller,279117
+Javel,3602308
+La Bonneville-sur-Iton,8913
+La Cave,330
+La Crèche,13394
+La Jarrie,0
+La Ménitré,130655
+La Valbonne,187822
+Labergement-Sainte-Marie,8873
+Laigneville,176956
+Lancey,129970
+Langres,90181
+Le Dramont,6413
+Le Vieux Briollay,20489
+Les Islettes,154
+Lozanne,388852
+Lubersac,2198
+Le Thor,49717
+Le Toec,3717
+Le Vauriat,259
+L'Etang les Sablons,0
+Livron-sur-Drôme,45386
+Longueau,585274
+Louhossoa,484
+Lyon Gorge de Loup,649637
+Marmande,541890
+Metz,10320600
+Montaudran,26387
+Mont-de-Marsan,351239
+Montigny - Beauchamp,4996765
+Mulhouse Musées,0
+Mullerhof,8688
+Munster Badischhof,11186
+Neussargues,24880
+Nevers Le Banlay,44787
+Nissan,1114
+Noyen-sur-Sarthe,75983
+Oissel,373273
+Paris Austerlitz,24119239
+Pavilly,215260
+Persan - Beaumont,3487981
+Petit-Croix,23786
+Pierre-Buffière,14953
+Planès,638
+Pleudihen-sur-Rance,1588
+Pontcharra sur Bréda,594028
+Pont-de-Claix-L’Étoile,0
+Pontivy,18598
+Prouvy - Thiant,828
+Reims,4131938
+Ribeauvillé,21939
+Roquebrune-Cap-Martin,50498
+Russ Hersbach,68740
+Saint-Chéron,588563
+Saint-Clair - Les Roches,538322
+Sainte-Léocadie,150
+Saint-Florentin - Vergigny,68353
+Saint-Geours-de-Maremne,7126
+Saint-Gratien,2948463
+Saint-Jean-d'Angély,51363
+Saint-Lothain,4154
+Saint-Maurice-de-Beynost,175857
+Saint-Nom-la-Bretèche Forêt de Marly T13,0
+Saint-Raphaël Valescure,1525346
+Santes,50164
+Trémolat,4761
+Valdahon Camp Militaire,3740
+Valleroy - Moineville,11184
+Varetz,1797
+Vaux-sous-Aubigny,256
+Véretz - Montlouis,24904
+Vielmur-sur-Agout,24362
+Villeneuve Triage,1502738
+Villeneuve-Loubet,258298
+Villepinte,2254753
+Vitré,816081
+Voujeaucourt,10910
+Vrigne-Meuse,7036
+Wihr-au-Val - Soultzbach,38570
+Wittelsheim,0
+Massy TGV,2800899
+Mazingarbe,1373
+Mesves - Bulcy,5750
+Montbartier,51823
+Montbré,3103
+Montrichard,74869
+Morlaix,705448
+Mouchard,146418
+Nesle,66017
+Neufchâteau,80707
+Niolon,34892
+Nogent-l'Artaud - Charly,470671
+Orange,520170
+Pantin,8605431
+Paris Montparnasse,68930603
+Perpignan,2197968
+Picquigny,70293
+Pléchâtel,24308
+Poissy,10598539
+Poitiers,4307757
+Pont-de-l'Arche,10860
+Pontmort,25693
+Port-Brillet,61758
+Port-de-Bouc,61419
+Quesnoy-le-Montant,1658
+Rassuen,3614
+Régny,30071
+Rémilly,272987
+Rocamadour - Padirac,6896
+Route de Launaguet,29
+Rungis La Fraternelle,816513
+Sains-du-Nord,67083
+Saint-Agnan,1128
+Saint-Aigulin - La Roche-Chalais,11140
+Saint-Ay,21231
+Sainte-Colombe,13097
+Saint-Germain-les-Belles,14775
+Saint-Lô,327311
+Saint-Martin du Touch,8637
+Saint-Martin-d'Oney,35243
+Saint-Michel Notre-Dame,32959046
+Saint-Priest-Taurion,27176
+Saint-Sever,341
+Saint-Vit,256856
+Sathonay - Rillieux,239512
+Tarbes,637206
+Thun le Paradis,345491
+Tourville-la-Rivière,2045
+Tulle,225328
+Turenne,400
+Vaumoise,621
+Vigeois,8686
+Vignory,4292
+Voivres-lès-le-Mans,22490
+Ytrac,2
+Achères Grand Cormier,241046
+Apach,1066
+Arpajon,1635441
+Aubergenville Élisabethville,1502962
+Auterive,513079
+Avignon Centre,2886282
+Ax-les-Thermes,87362
+Bantzenheim,10914
+Baule,11778
+Bayard,2037
+Besançon Franche-Comté TGV,783470
+Besançon Viotte,2333037
+Beslé,20567
+Betton,59721
+Boissy-l'Aillerie,233191
+Bornel - Belle-Église,359394
+Boussens,232257
+Bretenoux - Biars,21919
+Brignac,72
+Bueil,127653
+Buno - Gironville,74127
+Buzy en Béarn,7842
+Campagnac - Saint-Geniez,846
+Capdenac,95169
+Caudrot,8742
+Caudry,115271
+Chantonnay,19927
+Chaugey,14777
+Clisson,965360
+Commercy,210915
+Courbevoie,4048997
+Culmont - Chalindrey,100673
+Decize,101184
+Dombasle-sur-Meurthe,385871
+Dorlisheim,89146
+Epfig,30750
+Épierre - Saint-Léger,30275
+Épouville,2367
+Erdre Active,20552
+Évian-les-Bains,234717
+Firminy,308309
+Font-Romeu-Odeillo-Via,45205
+Gargenville,323122
+Gennevilliers,2234373
+Germaine,20198
+Halte de Fontanil – Lycée de Drap,24618
+Hirson Écoles,58573
+Isbergues,245167
+Kogenheim,31420
+La Garde,90856
+La Gouesnière - Cancale - Saint-Méloir-des-Ondes,26543
+L'Arbresle,919562
+Lavaufranche,301
+Le Cailar,234
+Le Cellier,33316
+Le Grau-du-Roi,74306
+Le Havre,2187132
+Le Pont-de-Beauvoisin,208662
+Le Theil - La Rouge,21490
+Les Deux Jumeaux,22642
+Les Grésillons,2446842
+L'Hospitalet-près-l'Andorre,21743
+Liesle,8435
+Lunel-Viel,9316
+Lutzelhouse,198824
+Luzenac - Garanou,9369
+Magny - Blandainville,1987
+Maintenon,1520697
+Massy Europe,0
+Mirecourt,153531
+Montauban-de-Bretagne,206894
+Montbarrey,561
+Mouroux,123599
+Munster,343104
+Nice,9761445
+Nice Saint-Augustin,1345721
+Olette - Canaveilles,1134
+Pertuis,51241
+Pierrelatte,357908
+Plancoët,18489
+Plougonver,5149
+Pont de Lignon,302
+Pont Petit,253752
+Aix-en-Provence,1076187
+Puget-Ville,15366
+Albert,559527
+Roscoff,30629
+Amifontaine,11071
+Ruffey-lès-Echirey,17446
+Aubigny-au-Bac,52267
+Saint-André-de-Cubzac,408928
+Bagnac-sur-Célé,4367
+Saint-Antoine,30930
+Bègles,22853
+Saint-Dalmas de Tende,7171
+Belle-Isle - Bégard,3489
+Saint-Dizier,284724
+Bitschwiller-lès-Thann,37642
+Saint-Étienne La Terrasse,132894
+Bolquère - Eyne,1720
+Saint-Nabord,2351
+Bouray,1408495
+Saint-Piat,226140
+Bourg-Saint-Maurice,419412
+Saint-Pierre-Quiberon,3208
+Boutigny-sur-Essonne,206851
+Saint-Pol-sur-Ternoise,229216
+Brélidy - Plouëc,2903
+Saint-Quentin en Yvelines - Montigny-le-Bretonneux,13789333
+Bretigny - Norges,9460
+Saône,30774
+Briançon,229994
+Sceaux - Boëssé,5511
+Bruz,132642
+Sèvres Rive Gauche,2555121
+Calonne-Ricouart,70921
+Siorac-en-Périgord,6911
+Carantilly - Marigny,1697
+Sorgues - Châteauneuf-du-Pape,122489
+Cassis,283616
+Strasbourg Roethig,61980
+Cercy-la-Tour,34819
+Touët-de-l'Escarène,2019
+Cesson,2259694
+Toulon,5371539
+Châlons-en-Champagne,966352
+Valergues - Lansargues,10254
+Château-l'Évêque,1163
+Vannes,1653574
+Châteauneuf - Bujaleuf,2849
+Vendenheim,118122
+Chauffailles,31888
+Versailles Rive Droite,5357929
+Clermont La Pardieu,386177
+Vierzon,1107242
+Colombier-Fontaine,14259
+Villiers-sur-Marne - Le Plessis-Trévise,8383560
+Dieulouard,114246
+Vitry-en-Artois,97110
+Amagne - Lucquy,40539
+Vivoin - Beaumont,43879
+Amilly Ouerray,23290
+Wambaix,0
+Arvant,43701
+Ebersviller,7297
+Aulnay-sous-Bois,23726233
+Étampes,2848779
+Frynaudour,607
+Balagny Saint-Épin,14172
+Gan,2578
+Bengy-sur-Craon,7331
+Bétaille,70
+Jacques Monod la Demi-Lieue,10051
+Blangy-sur-Ternoise,1916
+La Bouteille,5906
+Bois-le-Roi,1287788
+Bouzonville,30252
+La Guerche-sur-l'Aubois,27400
+Breuil - Romain,23285
+La Trinité Victor,43333
+Champagné,40979
+Labège Village,18291
+Chaumont,600403
+Lamure-sur-Azergues,32362
+Landivisiau,165764
+Cordes - Vindrac,9877
+Le Pont-de-Claix,12466
+Ennevelin,907
+Lézignan-Corbières,90191
+Feyzin,123307
+Limersheim,86933
+Gravigny Balizy,553195
+Gros Noyer Saint-Prix,1680959
+Gudmont,1642
+Ingrandes sur Vienne,3017
+Jonzac,103847
+Ker Lann,63675
+Krimmeri Meinau,188725
+La Baule Les Pins,15448
+La Rochefoucauld,20238
+La Suze-sur-Sarthe,151550
+Lunas,81
+Langon,801550
+Marlieux - Châtillon,100901
+Martigny-les-Bains,13316
+Vernouillet - Verneuil,2613809
+Mauves-sur-Loire,16069
+Villeneuve-lès-Maguelone,9789
+Mennecy,1194181
+Vonnas,92618
+Mérignac Arlac,83656

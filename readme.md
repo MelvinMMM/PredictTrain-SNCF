@@ -1,60 +1,69 @@
-# Arbitrage Travail-Région (Hyper-Local)
+# Arbitrage Télétravail
 
-## Présentation du Projet
-Ce projet propose une application d'aide à la décision pour le télétravail en Île-de-France et en régions. 
-L'objectif est d'indiquer aux salariés s'il est judicieux de se rendre au bureau ou de privilégier le télétravail en fonction du risque de saturation des transports en commun (météo, affluence de la gare, mouvements sociaux, type de jour).
+Une application web interactive développée avec Streamlit pour aider les navetteurs quotidiens et les travailleurs longue distance à prendre la meilleure décision : **aller au bureau ou poser une journée de télétravail / RTT.**
 
----
-
-## La Démarche Scientifique : Du Machine Learning à l'Algorithme Déterministe
-
-Le projet a fait l'objet d'un pivot technique majeur durant sa conception pour garantir la fiabilité des prédictions.
-
-**Le blocage des données (Machine Learning) :**
-L'approche initiale visait à utiliser un modèle `RandomForestClassifier`. Cependant, les données en Open Data de la SNCF (ponctualité, régularité) ne sont fournies qu'à une échelle **mensuelle**. Il est mathématiquement impossible d'entraîner une IA à prédire des perturbations **journalières** (liées à la météo du jour ou à une grève ponctuelle) avec une cible mensuelle lissée.
-
-**La Solution (Scoring Déterministe) :**
-Nous avons remplacé la "boîte noire" de l'IA par un algorithme de scoring transparent et pondéré. Le système attribue des points de "stress" au réseau en temps réel selon des critères précis :
-* Volume de précipitations et présence de neige.
-* Vitesse du vent.
-* Jour de la semaine (pénalisation des mardis/jeudis).
-* Annonce de mouvements sociaux.
-* Fréquence réelle de passage des trains dans la gare de départ ciblée.
+L'outil croise des données historiques de la SNCF avec des prévisions météorologiques en temps réel pour fournir une recommandation fiable et hyper-locale.
 
 ---
 
-## Fonctionnalités Clés
-* **Géolocalisation Dynamique :** L'utilisateur saisit sa ville, l'API de Geocoding récupère les coordonnées GPS exactes.
-* **Météo Hyper-Locale :** Appel à l'API Open-Meteo pour récupérer les prévisions précises de la zone de départ.
-* **Évaluation Instantanée :** Affichage d'un verdict clair (🟢 Bureau, 🟠 Télétravail Conseillé, 🔴 Télétravail Fortement Recommandé).
-* **Tableaux de Bord :** Visualisation de la tendance sur les 7 prochains jours et estimation de l'affluence horaire.
+## Fonctionnalités
+
+* **Double Environnement :** Prise en charge des trajets longue distance (TGV National) et des trajets pendulaires franciliens (Transilien & RER).
+* **Algorithme de Recommandation :** Calcul d'un "score de saturation" qui évalue le risque du trajet (🔴 Télétravail Fortement Recommandé, 🟠 Télétravail Conseillé, 🟢 Allez au Bureau).
+* **Météo Intelligente et Géolocalisée :** Déduction automatique de la ville à partir du nom de la gare de départ et récupération des conditions météo (pluie, neige, vent) via l'API Open-Meteo.
+* **Tableau de Bord Analytique :** * TGV : Taux d'annulation, ponctualité moyenne, et graphique de répartition historique des causes de retard.
+  * Transilien/RER : Courbe d'évolution temporelle de la ponctualité selon la ligne empruntée.
+* **Gestion des Aléas :** Pondération spécifique pour les mouvements sociaux (grèves), les jours fériés, et l'affluence inhérente au jour de la semaine (lundi vs vendredi).
 
 ---
 
-## Stack Technique
-* **Langage :** Python 3
-* **Interface Web :** Streamlit
-* **Manipulation de données :** Pandas, Numpy
-* **APIs externes :** Open-Meteo (Forecast & Geocoding), API Jours Fériés (Gouv.fr)
+## Prérequis et Installation
+
+**1. Cloner ou télécharger le dépôt**
+
+**2. Installer les dépendances Python**
+L'application requiert les bibliothèques suivantes :
+```bash
+pip install streamlit pandas requests numpy altair
+```
+
+**3. Récupérer les jeux de données**
+Le projet nécessite les données historiques de la SNCF. Si le dossier data/ est vide, lancez simplement le script de récupération automatique qui se connectera aux API Open Data de la SNCF :
+
+```bash
+python recuperation.py
+```
+
+**4. Lancer l'application**
+```bash
+streamlit run app.py
+```
 
 ---
 
-## Architecture du Projet
+## Arborescence du Projet
 
 ```text
-├── app.py 
-├── data/
-│   └── referentiel_gares.csv 
+C:\Users\melvi\Documents\DECODE\Machine Learning\Projet
+├── app.py                  
+├── recuperation.py         
+├── data/                   
+│   ├── ponctualite-mensuelle-transilien.csv
+│   ├── referentiel_gares.csv
+│   └── regularite-mensuelle-tgv-aqst.csv
 └── readme.md
+```
+## Sources de Données
 
-## Comment lancer le projet en local
+L'application repose sur le croisement de données publiques et d'API en temps réel :
 
-1. Assurez-vous d'avoir Python installé.
-2. Installez les dépendances requises :
-   ```bash
-   pip install pandas scikit-learn streamlit requests
-   ```
-3. Lancer l'application :
-   ```bash
-   py -m streamlit run app.py
-   ```
+### 1. SNCF Open Data (Fichiers CSV)
+
+* **Régularité mensuelle TGV par liaisons (AQST) :** Analyse historique des retards, annulations et causes de retards sur les axes nationaux.
+* **Ponctualité mensuelle Transilien :** Historique de performance par ligne (RER et trains de banlieue) depuis 2013.
+* **Fréquentation en gares :** Utilisée pour calculer le score de saturation en fonction de l'affluence habituelle de la gare de départ.
+
+### 2. API Externes (Temps Réel)
+
+* **Open-Meteo API :** `Geocoding` : Conversion du nom de la gare en coordonnées GPS.
+* **API Jours Fériés (Gouvernement) :** Identification automatique des jours fériés en France métropolitaine pour ajuster les prédictions d'affluence.
